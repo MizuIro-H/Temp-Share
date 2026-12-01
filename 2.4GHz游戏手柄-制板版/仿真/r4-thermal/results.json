@@ -1,0 +1,295 @@
+{
+  "ambient_C": 30,
+  "thermal_regulation_typical_C": 145,
+  "solidMesh": {
+    "base": {
+      "nodes": 55335,
+      "hexahedra": 43336
+    },
+    "fine": {
+      "nodes": 194050,
+      "hexahedra": 153632
+    }
+  },
+  "airMesh": {
+    "cells": 94763,
+    "solver": "buoyantBoussinesqSimpleFoam",
+    "version": "1912.200626"
+  },
+  "airFit": {
+    "base": {
+      "400": {
+        "patches": {
+          "boardTop": {
+            "heat_W": 0.2209235227783661,
+            "equivalent_h_W_per_m2K": 4.321695289877366
+          },
+          "boardBottom": {
+            "heat_W": 0.1371190401414542,
+            "equivalent_h_W_per_m2K": 3.6313212171499516
+          },
+          "boardEdge": {
+            "heat_W": 0.00783840434655129,
+            "equivalent_h_W_per_m2K": 4.603458613823116
+          },
+          "package": {
+            "heat_W": 0.045988029565024534,
+            "equivalent_h_W_per_m2K": 11.764069011189752
+          }
+        },
+        "total_convection_W": 0.41186899683139616,
+        "velocity_peak_m_per_s": 0.201851604865539
+      },
+      "500": {
+        "patches": {
+          "boardTop": {
+            "heat_W": 0.22113315856634697,
+            "equivalent_h_W_per_m2K": 4.325796175043929
+          },
+          "boardBottom": {
+            "heat_W": 0.13722775880306426,
+            "equivalent_h_W_per_m2K": 3.6342004116235818
+          },
+          "boardEdge": {
+            "heat_W": 0.0078458497581781,
+            "equivalent_h_W_per_m2K": 4.607831269630542
+          },
+          "package": {
+            "heat_W": 0.045978204529886435,
+            "equivalent_h_W_per_m2K": 11.761555696475137
+          }
+        },
+        "total_convection_W": 0.41218497165747575,
+        "velocity_peak_m_per_s": 0.19758032446351892
+      },
+      "600": {
+        "patches": {
+          "boardTop": {
+            "heat_W": 0.22102721789240906,
+            "equivalent_h_W_per_m2K": 4.323723768693505
+          },
+          "boardBottom": {
+            "heat_W": 0.1373922919353483,
+            "equivalent_h_W_per_m2K": 3.638557739778525
+          },
+          "boardEdge": {
+            "heat_W": 0.007853063852567083,
+            "equivalent_h_W_per_m2K": 4.6120680738942195
+          },
+          "package": {
+            "heat_W": 0.046100949240036215,
+            "equivalent_h_W_per_m2K": 11.792954676918923
+          }
+        },
+        "total_convection_W": 0.41237352292036067,
+        "velocity_peak_m_per_s": 0.19593670013027228
+      }
+    },
+    "lowCell": {
+      "400": {
+        "patches": {
+          "boardTop": {
+            "heat_W": 0.3161393178671081,
+            "equivalent_h_W_per_m2K": 4.68120395748866
+          },
+          "boardBottom": {
+            "heat_W": 0.19008169208799955,
+            "equivalent_h_W_per_m2K": 3.813154822218224
+          },
+          "boardEdge": {
+            "heat_W": 0.010462637691927294,
+            "equivalent_h_W_per_m2K": 4.660631948164102
+          },
+          "package": {
+            "heat_W": 0.0631954779156016,
+            "equivalent_h_W_per_m2K": 12.155472185589034
+          }
+        },
+        "total_convection_W": 0.5798791255626365,
+        "velocity_peak_m_per_s": 0.230397743956453
+      },
+      "500": {
+        "patches": {
+          "boardTop": {
+            "heat_W": 0.31648932585977835,
+            "equivalent_h_W_per_m2K": 4.68638666874234
+          },
+          "boardBottom": {
+            "heat_W": 0.1902591856720416,
+            "equivalent_h_W_per_m2K": 3.816715451905745
+          },
+          "boardEdge": {
+            "heat_W": 0.01047333657032688,
+            "equivalent_h_W_per_m2K": 4.6653978146642014
+          },
+          "package": {
+            "heat_W": 0.06322909611298132,
+            "equivalent_h_W_per_m2K": 12.161938551168618
+          }
+        },
+        "total_convection_W": 0.5804509442151281,
+        "velocity_peak_m_per_s": 0.22929920059755587
+      },
+      "600": {
+        "patches": {
+          "boardTop": {
+            "heat_W": 0.31650806746788374,
+            "equivalent_h_W_per_m2K": 4.686664183385645
+          },
+          "boardBottom": {
+            "heat_W": 0.19049961247930486,
+            "equivalent_h_W_per_m2K": 3.821538560483093
+          },
+          "boardEdge": {
+            "heat_W": 0.010480488446392952,
+            "equivalent_h_W_per_m2K": 4.668583652028002
+          },
+          "package": {
+            "heat_W": 0.06349977255401759,
+            "equivalent_h_W_per_m2K": 12.214002402235696
+          }
+        },
+        "total_convection_W": 0.5809879409475991,
+        "velocity_peak_m_per_s": 0.22447920198018803
+      }
+    }
+  },
+  "solid": {
+    "baseline": {
+      "power_W": 1.1682,
+      "junction_C": 123.964,
+      "package_top_peak_C": 118.69500000000005,
+      "theta_JA_K_per_W": 80.43485704502655,
+      "convection_W": 0.5470847769826028,
+      "radiation_W": 0.6211154657146465,
+      "power_balance_error_percent": 0.00002077531667595513
+    },
+    "fine": {
+      "power_W": 1.1682,
+      "junction_C": 126.54600000000005,
+      "package_top_peak_C": 121.12900000000002,
+      "theta_JA_K_per_W": 82.64509501797642,
+      "convection_W": 0.5472537633292217,
+      "radiation_W": 0.6209462247828254,
+      "power_balance_error_percent": -0.0000010176299301786665
+    },
+    "cfd_base": {
+      "power_W": 1.1682,
+      "junction_C": 126.68900000000002,
+      "package_top_peak_C": 120.21000000000004,
+      "theta_JA_K_per_W": 82.76750556411577,
+      "convection_W": 0.4733793763164972,
+      "radiation_W": 0.6948204378125394,
+      "power_balance_error_percent": -0.000015910885403815374
+    },
+    "cfd_low": {
+      "power_W": 1.5732,
+      "junction_C": 158.43,
+      "package_top_peak_C": 149.40200000000004,
+      "theta_JA_K_per_W": 81.63615560640733,
+      "convection_W": 0.649251649654337,
+      "radiation_W": 0.9239486165836144,
+      "power_balance_error_percent": 0.000016923337875848936
+    },
+    "cfd_stiff": {
+      "power_W": 1.368,
+      "junction_C": 142.76000000000005,
+      "package_top_peak_C": 135.07100000000003,
+      "theta_JA_K_per_W": 82.42690058479535,
+      "convection_W": 0.5487573591081472,
+      "radiation_W": 0.8192427248749441,
+      "power_balance_error_percent": 0.000006139114850007219
+    },
+    "cfd_mid": {
+      "power_W": 1.392,
+      "junction_C": 141.23400000000004,
+      "package_top_peak_C": 133.572,
+      "theta_JA_K_per_W": 79.90948275862073,
+      "convection_W": 0.5781754988598317,
+      "radiation_W": 0.8138232479019407,
+      "power_balance_error_percent": -0.00009003148185464304
+    },
+    "open_board": {
+      "power_W": 1.1682,
+      "junction_C": 118.95700000000005,
+      "package_top_peak_C": 113.48000000000002,
+      "theta_JA_K_per_W": 76.14877589453866,
+      "convection_W": 0.6111299752780266,
+      "radiation_W": 0.5570716957918098,
+      "power_balance_error_percent": 0.00014304655337325233
+    },
+    "stock": {
+      "power_W": 0.16859,
+      "junction_C": 43.81900000000002,
+      "package_top_peak_C": 43.11700000000002,
+      "theta_JA_K_per_W": 81.96808826146282,
+      "convection_W": 0.0826775846218944,
+      "radiation_W": 0.08591276347969717,
+      "power_balance_error_percent": 0.00020647819655946864
+    },
+    "near_4v": {
+      "power_W": 0.7632,
+      "junction_C": 91.87,
+      "package_top_peak_C": 88.54200000000003,
+      "theta_JA_K_per_W": 81.06656184486374,
+      "convection_W": 0.3641975616216754,
+      "radiation_W": 0.39900249328986764,
+      "power_balance_error_percent": 0.000007194908671294418
+    },
+    "adverse": {
+      "power_W": 1.1682,
+      "junction_C": 133.20600000000002,
+      "package_top_peak_C": 128.06800000000004,
+      "theta_JA_K_per_W": 88.3461736004109,
+      "convection_W": 0.3882635080306507,
+      "radiation_W": 0.7799362095166975,
+      "power_balance_error_percent": -0.000024178449898305626
+    },
+    "low_cell": {
+      "power_W": 1.5732,
+      "junction_C": 155.52800000000002,
+      "package_top_peak_C": 148.17900000000003,
+      "theta_JA_K_per_W": 79.7915077548945,
+      "convection_W": 0.722960824949527,
+      "radiation_W": 0.8502389876601726,
+      "power_balance_error_percent": -0.000011911409889902508
+    },
+    "stiff_5v07": {
+      "power_W": 1.368,
+      "junction_C": 139.603,
+      "package_top_peak_C": 133.32500000000005,
+      "theta_JA_K_per_W": 80.11915204678363,
+      "convection_W": 0.6347159321909491,
+      "radiation_W": 0.7332843336550157,
+      "power_balance_error_percent": 0.0000194331845449899
+    },
+    "adverse_low": {
+      "power_W": 1.5732,
+      "junction_C": 167.53400000000005,
+      "package_top_peak_C": 160.293,
+      "theta_JA_K_per_W": 87.42308670226294,
+      "convection_W": 0.5097528987640478,
+      "radiation_W": 1.0634474264672886,
+      "power_balance_error_percent": 0.000020673235223031445
+    },
+    "plate_580": {
+      "power_W": 1.04169,
+      "junction_C": 122.32900000000001,
+      "package_top_peak_C": 117.81100000000004,
+      "theta_JA_K_per_W": 88.63385460165694,
+      "convection_W": 0.34899088758482955,
+      "radiation_W": 0.6926991889288414,
+      "power_balance_error_percent": 0.000007345147880331525
+    }
+  },
+  "estimatedLowCellThermalLimit": {
+    "nominal": {
+      "power_W": 1.4018396143788787,
+      "current_A": 0.7946904845297071
+    },
+    "adverse": {
+      "power_W": 1.3073450128175246,
+      "current_A": 0.7374872111540317
+    }
+  }
+}

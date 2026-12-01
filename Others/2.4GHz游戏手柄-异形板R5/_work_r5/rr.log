@@ -1,0 +1,354 @@
+routed RIGHT5 True ripped ['ADC1_X', 'ADC1_Y', 'LEFT1', 'RIGHT2']
+routed RIGHT2 True ripped ['OLED_SCL', 'VBUS_SENSE']
+routed LEFT1 True ripped ['BOOT0', 'LEFT2', 'LEFT4', 'NRST']
+routed ADC1_X True ripped ['LEFT1', 'RIGHT5']
+routed ADC1_Y True ripped ['RIGHT1']
+routed OLED_SCL True ripped ['ADC1_X', 'ADC2_X', 'RIGHT2', 'RIGHT3', 'VBUS_SENSE']
+  drop stub VBUS_SENSE ('l', 'e68a5fd870245a4e')
+  drop stub VBUS_SENSE ('v', 'd16d423e123b0890')
+routed VBUS_SENSE True ripped ['OLED_SCL']
+routed LEFT4 True ripped []
+routed NRST True ripped ['LEFT1', 'SWDIO']
+routed BOOT0 True ripped []
+routed LEFT2 True ripped ['SWCLK', 'USB_PU_EN']
+  drop stub LEFT1 ('l', '02126d315441c737')
+  drop stub LEFT1 ('v', '07cfa389dbbbb7a2')
+routed LEFT1 True ripped []
+  drop stub RIGHT5 ('l', 'l12')
+  drop stub RIGHT5 ('l', 'l13')
+routed RIGHT5 True ripped ['$1N10', 'ADC2_Y', 'CSN_2.4G', 'MOSI_2.4G', 'OLED_SDA']
+routed RIGHT1 True ripped ['ADC1_X', 'ADC1_Y', 'BOOT1']
+routed RIGHT2 True ripped ['ADC2_Y', 'NRST', 'RIGHT4', 'RIGHT5']
+routed RIGHT3 True ripped ['BOOT1', 'RIGHT2']
+routed ADC1_X True ripped ['ADC1_Y', 'ADC2_X']
+  drop stub ADC2_X ('l', 'c3ad3499a952cfdc')
+  drop stub ADC2_X ('l', 'cf1c8169641e4c42')
+  drop stub ADC2_X ('l', 'e3cf4ac792948fd2')
+  drop stub ADC2_X ('l', '1a4b36bc01d40b2d')
+  FAIL ADC2_X ['C4_1']
+routed ADC2_X False ripped []
+routed OLED_SCL True ripped []
+routed SWDIO True ripped ['USB_PU_EN']
+  drop stub USB_PU_EN ('l', '6f770693d458bea7')
+  drop stub USB_PU_EN ('l', '4f2bd05ec6139ec3')
+  drop stub USB_PU_EN ('l', '233da5ce2850507f')
+routed USB_PU_EN True ripped ['LEFT2']
+  drop stub SWCLK ('l', '24240d715292ebf7')
+  drop stub SWCLK ('l', '6e098c4b41faa86a')
+  drop stub SWCLK ('v', 'a47b16a4d65c436c')
+routed SWCLK True ripped ['KEY1', 'LEFT2']
+routed CSN_2.4G True ripped ['UART_RX', 'UART_TX']
+routed OLED_SDA True ripped ['MISO_2.4G', 'RIGHT5']
+routed MOSI_2.4G True ripped ['CSN_2.4G', 'IRQ_2.4G', 'OLED_SDA', 'USB_PWR_ON']
+routed $1N10 True ripped ['OLED_SCL', 'RIGHT2']
+routed ADC2_Y True ripped ['ADC1_X', 'LEFT1', 'RIGHT5']
+  drop stub ADC1_Y ('l', 'l63')
+routed ADC1_Y True ripped ['ADC1_X']
+  drop stub BOOT1 ('l', 'daa31a9e4282e001')
+  drop stub BOOT1 ('l', 'cb046910c5b91c62')
+  drop stub BOOT1 ('l', '59a6358d93ea8639')
+  drop stub BOOT1 ('l', '6f9b134d3a35c216')
+  drop stub BOOT1 ('l', 'c6eb0cfca7aa3264')
+  FAIL BOOT1 ['R44_1']
+routed BOOT1 False ripped []
+routed NRST True ripped ['SWDIO']
+routed RIGHT4 True ripped ['$1N2', 'VBUS_SENSE']
+  drop stub RIGHT5 ('l', 'l16')
+  drop stub RIGHT5 ('l', 'l17')
+  drop stub RIGHT5 ('l', 'l18')
+  drop stub RIGHT5 ('l', 'l171')
+  drop stub RIGHT5 ('l', 'l172')
+  drop stub RIGHT5 ('l', 'l173')
+  drop stub RIGHT5 ('l', 'l174')
+  drop stub RIGHT5 ('l', 'l175')
+  drop stub RIGHT5 ('l', 'l176')
+  drop stub RIGHT5 ('l', 'l177')
+  drop stub RIGHT5 ('l', 'l179')
+  drop stub RIGHT5 ('l', 'l180')
+  drop stub RIGHT5 ('l', 'l181')
+  drop stub RIGHT5 ('l', 'l182')
+  drop stub RIGHT5 ('l', 'l183')
+  drop stub RIGHT5 ('l', 'l184')
+  drop stub RIGHT5 ('l', 'l185')
+  drop stub RIGHT5 ('l', 'l186')
+  drop stub RIGHT5 ('l', 'l187')
+  drop stub RIGHT5 ('l', 'l188')
+  drop stub RIGHT5 ('l', 'l189')
+  drop stub RIGHT5 ('v', 'v3')
+  drop stub RIGHT5 ('v', 'v152')
+  drop stub RIGHT5 ('v', 'v153')
+  drop stub RIGHT5 ('v', 'v154')
+  drop stub RIGHT5 ('v', 'v155')
+  drop stub RIGHT5 ('v', 'v156')
+  drop stub RIGHT5 ('v', 'v157')
+  drop stub RIGHT5 ('v', 'v158')
+  drop stub RIGHT5 ('v', 'v159')
+  drop stub RIGHT5 ('v', 'v160')
+routed RIGHT5 True ripped ['RIGHT4']
+  drop stub RIGHT2 ('l', '4aee727793a8912e')
+  drop stub RIGHT2 ('l', '67e5c6966f66a538')
+  drop stub RIGHT2 ('l', 'd694b3b03739cd94')
+  drop stub RIGHT2 ('l', '76af6a14d3aceabe')
+routed RIGHT2 True ripped ['KEY2', 'RIGHT5']
+  FAIL ADC2_X ['C4_1']
+routed ADC2_X False ripped []
+  drop stub LEFT2 ('l', 'l136')
+  drop stub LEFT2 ('l', 'l137')
+  drop stub LEFT2 ('l', 'l139')
+  drop stub LEFT2 ('l', 'l140')
+  drop stub LEFT2 ('l', 'l141')
+  drop stub LEFT2 ('l', 'l142')
+  drop stub LEFT2 ('l', 'l143')
+  drop stub LEFT2 ('l', 'l144')
+  drop stub LEFT2 ('l', 'l145')
+  drop stub LEFT2 ('l', 'l146')
+  drop stub LEFT2 ('l', 'l147')
+  drop stub LEFT2 ('l', 'l148')
+  drop stub LEFT2 ('v', 'v127')
+  drop stub LEFT2 ('v', 'v128')
+  drop stub LEFT2 ('v', 'v130')
+  drop stub LEFT2 ('v', 'v131')
+routed LEFT2 True ripped ['NRST', 'SWCLK']
+routed KEY1 True ripped ['LEFT1', 'SWCLK']
+routed UART_TX True ripped ['CSN_2.4G', 'RIGHT5', 'SCK_2.4G']
+routed UART_RX True ripped ['CC1', 'CE_2.4G', 'CSN_2.4G', 'SCK_2.4G', 'UART_TX', 'USB_PWR_ON']
+routed MISO_2.4G True ripped ['OLED_SDA', 'RIGHT5']
+  drop stub CSN_2.4G ('l', '11f233cf3ca03ab6')
+routed CSN_2.4G True ripped ['UART_RX']
+  drop stub USB_PWR_ON ('l', 'dd7c1a5eabbc0e61')
+  drop stub USB_PWR_ON ('l', 'ad7422cafeabd37a')
+  drop stub USB_PWR_ON ('l', 'b636fdc5473a9af2')
+routed USB_PWR_ON True ripped ['OLED_SCL']
+  drop stub OLED_SDA ('l', '9324c22363b2d0ed')
+  drop stub OLED_SDA ('l', '221bc1f83d3c2143')
+  drop stub OLED_SDA ('l', 'dbed755419cfd09f')
+  drop stub OLED_SDA ('l', 'eea9fa60a7c8bc7a')
+routed OLED_SDA True ripped ['MISO_2.4G']
+  drop stub IRQ_2.4G ('l', '749cb4a0c008f122')
+  drop stub IRQ_2.4G ('l', 'b9b33431b3ff0eb9')
+  drop stub IRQ_2.4G ('l', '6b1b594aaaf39b87')
+  drop stub IRQ_2.4G ('v', '14df6c268022d795')
+  drop stub IRQ_2.4G ('v', '35d02d349788c837')
+routed IRQ_2.4G True ripped ['MOSI_2.4G']
+  drop stub OLED_SCL ('l', 'l273')
+  drop stub OLED_SCL ('l', 'l274')
+  drop stub OLED_SCL ('v', 'v78')
+  drop stub OLED_SCL ('v', 'v270')
+  drop stub OLED_SCL ('v', 'v271')
+routed OLED_SCL True ripped []
+  drop stub ADC1_X ('l', 'l258')
+  drop stub ADC1_X ('l', 'l259')
+  drop stub ADC1_X ('l', 'l260')
+  drop stub ADC1_X ('l', 'l261')
+  drop stub ADC1_X ('l', 'l262')
+  drop stub ADC1_X ('l', 'l263')
+  drop stub ADC1_X ('v', 'v253')
+  drop stub ADC1_X ('v', 'v254')
+  drop stub ADC1_X ('v', 'v255')
+routed ADC1_X True ripped []
+  drop stub LEFT1 ('l', 'c60682386a60430b')
+  drop stub LEFT1 ('l', '93ef79be567f8d43')
+  drop stub LEFT1 ('l', '9dc891cfeb0e3094')
+  drop stub LEFT1 ('v', '98014031d2c085c5')
+routed LEFT1 True ripped []
+routed BOOT1 True ripped ['ADC1_X', 'RIGHT2']
+routed SWDIO True ripped ['NRST']
+routed $1N2 True ripped ['ADC1_X', 'BOOT1', 'RIGHT1', 'RIGHT3', 'RIGHT5', 'USB_PWR_ON']
+routed VBUS_SENSE True ripped ['RIGHT4']
+  drop stub RIGHT4 ('l', '7eb6279f6070f2de')
+  drop stub RIGHT4 ('l', '5d5ca092f9a2e6f3')
+  drop stub RIGHT4 ('l', '37ecd13da91dc6a2')
+  drop stub RIGHT4 ('l', '4135f57a6304f7d3')
+  drop stub RIGHT4 ('l', 'l435')
+  drop stub RIGHT4 ('l', 'l436')
+  drop stub RIGHT4 ('l', 'l437')
+  drop stub RIGHT4 ('l', 'l438')
+  drop stub RIGHT4 ('l', 'l439')
+  drop stub RIGHT4 ('v', '05f3ec5da15213a6')
+  drop stub RIGHT4 ('v', '68d7ef8455b8cde2')
+  drop stub RIGHT4 ('v', '73925a3c4de4d766')
+  drop stub RIGHT4 ('v', 'v428')
+  drop stub RIGHT4 ('v', 'v429')
+routed RIGHT4 True ripped ['ADC1_Y', 'RIGHT5', 'VBUS_SENSE']
+routed KEY2 True ripped ['RIGHT2', 'RIGHT4']
+  drop stub RIGHT5 ('l', 'l451')
+  drop stub RIGHT5 ('l', 'l453')
+  drop stub RIGHT5 ('l', 'l454')
+  drop stub RIGHT5 ('l', 'l455')
+  drop stub RIGHT5 ('l', 'l456')
+  drop stub RIGHT5 ('l', 'l457')
+  drop stub RIGHT5 ('l', 'l458')
+  drop stub RIGHT5 ('l', 'l459')
+  drop stub RIGHT5 ('l', 'l460')
+  drop stub RIGHT5 ('l', 'l461')
+  drop stub RIGHT5 ('l', 'l462')
+  drop stub RIGHT5 ('l', 'l463')
+  drop stub RIGHT5 ('l', 'l464')
+  drop stub RIGHT5 ('l', 'l465')
+  drop stub RIGHT5 ('l', 'l466')
+  drop stub RIGHT5 ('l', 'l467')
+  drop stub RIGHT5 ('l', 'l468')
+  drop stub RIGHT5 ('l', 'l469')
+  drop stub RIGHT5 ('l', 'l470')
+  drop stub RIGHT5 ('l', 'l471')
+  drop stub RIGHT5 ('l', 'l474')
+  drop stub RIGHT5 ('l', 'l475')
+  drop stub RIGHT5 ('l', 'l476')
+  drop stub RIGHT5 ('l', 'l477')
+  drop stub RIGHT5 ('l', 'l478')
+  drop stub RIGHT5 ('l', 'l479')
+  drop stub RIGHT5 ('l', 'l480')
+  drop stub RIGHT5 ('v', 'v440')
+  drop stub RIGHT5 ('v', 'v441')
+  drop stub RIGHT5 ('v', 'v442')
+  drop stub RIGHT5 ('v', 'v443')
+  drop stub RIGHT5 ('v', 'v444')
+  drop stub RIGHT5 ('v', 'v445')
+  drop stub RIGHT5 ('v', 'v446')
+  drop stub RIGHT5 ('v', 'v447')
+routed RIGHT5 True ripped ['RIGHT2']
+  FAIL ADC2_X ['C4_1']
+routed ADC2_X False ripped []
+  drop stub SWCLK ('l', 'l310')
+  drop stub SWCLK ('l', 'l311')
+  drop stub SWCLK ('l', 'l312')
+  drop stub SWCLK ('l', 'l313')
+  drop stub SWCLK ('v', 'v302')
+  drop stub SWCLK ('v', 'v303')
+  drop stub SWCLK ('v', 'v304')
+routed SWCLK True ripped ['BOOT0', 'KEY1', 'LEFT2']
+  drop stub NRST ('l', 'l420')
+  drop stub NRST ('l', 'l421')
+  drop stub NRST ('l', 'l422')
+routed NRST True ripped ['LEFT1', 'LEFT4', 'SWDIO']
+  drop stub SCK_2.4G ('l', '5bc785ed4b125525')
+routed SCK_2.4G True ripped ['UART_TX']
+  drop stub UART_TX ('l', 'l550')
+  drop stub UART_TX ('l', 'l551')
+  drop stub UART_TX ('l', 'l552')
+  drop stub UART_TX ('l', 'l553')
+  drop stub UART_TX ('l', 'l554')
+  drop stub UART_TX ('l', 'l555')
+  drop stub UART_TX ('l', 'l556')
+  drop stub UART_TX ('l', 'l557')
+  drop stub UART_TX ('l', 'l558')
+  drop stub UART_TX ('l', 'l559')
+  drop stub UART_TX ('l', 'l560')
+  drop stub UART_TX ('l', 'l561')
+  drop stub UART_TX ('l', 'l562')
+  drop stub UART_TX ('l', 'l563')
+  drop stub UART_TX ('l', 'l564')
+  drop stub UART_TX ('l', 'l565')
+  drop stub UART_TX ('l', 'l566')
+  drop stub UART_TX ('l', 'l567')
+  drop stub UART_TX ('l', 'l568')
+  drop stub UART_TX ('l', 'l569')
+  drop stub UART_TX ('l', 'l570')
+  drop stub UART_TX ('v', 'v533')
+  drop stub UART_TX ('v', 'v534')
+  drop stub UART_TX ('v', 'v535')
+  drop stub UART_TX ('v', 'v536')
+routed UART_TX True ripped ['$1N1', 'MOSI_2.4G', 'SCK_2.4G']
+routed CC1 True ripped []
+  FAIL CE_2.4G ['U1_2']
+routed CE_2.4G False ripped []
+routed UART_RX True ripped ['CC1', 'CC2', 'MOSI_2.4G', 'SCK_2.4G', 'USB_PWR_ON']
+routed MISO_2.4G True ripped ['OLED_SDA']
+  drop stub MOSI_2.4G ('l', 'l349')
+  drop stub MOSI_2.4G ('l', 'l350')
+  drop stub MOSI_2.4G ('l', 'l351')
+  drop stub MOSI_2.4G ('l', 'l353')
+  drop stub MOSI_2.4G ('l', 'l354')
+  drop stub MOSI_2.4G ('v', 'v340')
+  drop stub MOSI_2.4G ('v', 'v341')
+routed MOSI_2.4G True ripped ['IRQ_2.4G']
+  drop stub RIGHT2 ('l', 'l224')
+  drop stub RIGHT2 ('l', 'l225')
+  drop stub RIGHT2 ('l', 'l226')
+  drop stub RIGHT2 ('l', 'l227')
+  drop stub RIGHT2 ('l', 'l228')
+  drop stub RIGHT2 ('l', 'l229')
+  drop stub RIGHT2 ('l', 'l230')
+  drop stub RIGHT2 ('l', 'l231')
+  drop stub RIGHT2 ('l', 'l495')
+  drop stub RIGHT2 ('v', '68fb122bc87f9ddd')
+  drop stub RIGHT2 ('v', 'v213')
+  drop stub RIGHT2 ('v', 'v214')
+  drop stub RIGHT2 ('v', 'v215')
+routed RIGHT2 True ripped ['KEY2', 'MOSI_2.4G', 'OLED_SCL']
+  drop stub ADC1_X ('l', 'l256')
+  drop stub ADC1_X ('v', 'v252')
+  drop stub ADC1_X ('v', 'v658')
+routed ADC1_X True ripped ['$1N2', 'ADC1_Y']
+routed RIGHT1 True ripped []
+routed RIGHT3 True ripped ['ADC1_X', 'BOOT1']
+  drop stub BOOT1 ('l', 'bdb9c4cbab487ead')
+  FAIL BOOT1 ['R44_1']
+routed BOOT1 False ripped []
+  drop stub USB_PWR_ON ('l', 'l627')
+  drop stub USB_PWR_ON ('l', 'l628')
+  drop stub USB_PWR_ON ('l', 'l629')
+  drop stub USB_PWR_ON ('l', 'l630')
+  drop stub USB_PWR_ON ('v', 'v614')
+  drop stub USB_PWR_ON ('v', 'v615')
+routed USB_PWR_ON True ripped []
+  drop stub ADC1_Y ('l', 'ff34ffd2111c199f')
+  drop stub ADC1_Y ('l', 'cb93a20262644710')
+  drop stub ADC1_Y ('l', '2717ae90d1b8b0c4')
+  drop stub ADC1_Y ('l', 'adcc1cb7079f9fb5')
+  drop stub ADC1_Y ('l', '19db92e855dc18a5')
+  drop stub ADC1_Y ('v', '815bbe2f124ab55f')
+  drop stub ADC1_Y ('v', '56150a92c50e4441')
+  FAIL ADC1_Y ['U1_11']
+routed ADC1_Y False ripped []
+routed VBUS_SENSE True ripped ['MISO_2.4G', 'RIGHT2']
+routed RIGHT4 True ripped ['OLED_SCL', 'RIGHT5']
+  FAIL ADC2_X ['C4_1']
+routed ADC2_X False ripped []
+routed KEY1 True ripped []
+routed BOOT0 True ripped []
+routed LEFT2 True ripped ['KEY1']
+routed SWDIO True ripped ['LEFT2', 'SWCLK']
+routed LEFT4 True ripped []
+  drop stub LEFT1 ('l', 'l36')
+  drop stub LEFT1 ('l', 'l37')
+  drop stub LEFT1 ('l', 'l38')
+  drop stub LEFT1 ('l', 'l39')
+  drop stub LEFT1 ('l', 'l40')
+  drop stub LEFT1 ('l', 'l41')
+  drop stub LEFT1 ('l', 'l42')
+  drop stub LEFT1 ('v', 'v31')
+  drop stub LEFT1 ('v', 'v32')
+  drop stub LEFT1 ('v', 'v33')
+routed LEFT1 True ripped ['BOOT0']
+  drop stub SCK_2.4G ('l', 'l853')
+  drop stub SCK_2.4G ('l', 'l854')
+  drop stub SCK_2.4G ('l', 'l855')
+  drop stub SCK_2.4G ('l', 'l856')
+routed SCK_2.4G True ripped ['UART_TX']
+routed $1N1 True ripped []
+  FAIL CE_2.4G ['U1_2']
+routed CE_2.4G False ripped []
+  FAIL CC1 ['R36_2']
+routed CC1 False ripped []
+routed CC2 True ripped []
+routed OLED_SDA True ripped ['MISO_2.4G']
+routed IRQ_2.4G True ripped ['MISO_2.4G']
+routed MOSI_2.4G True ripped []
+  drop stub OLED_SCL ('l', 'l650')
+  drop stub OLED_SCL ('v', 'v645')
+routed OLED_SCL True ripped ['$1N1']
+routed KEY2 True ripped ['RIGHT4']
+routed $1N2 True ripped []
+routed ADC1_X True ripped ['ADC2_Y', 'CHG_EN']
+  FAIL BOOT1 ['R44_1']
+routed BOOT1 False ripped []
+  FAIL ADC1_Y ['U1_11']
+routed ADC1_Y False ripped []
+routed RIGHT2 True ripped ['VBUS_SENSE']
+  drop stub MISO_2.4G ('l', 'l937')
+routed MISO_2.4G True ripped ['IRQ_2.4G', 'SCK_2.4G']
+routed RIGHT5 True ripped []
+  FAIL ADC2_X ['C4_1']
+routed ADC2_X False ripped []
+ABORT

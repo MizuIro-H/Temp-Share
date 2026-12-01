@@ -1,0 +1,219 @@
+{
+  "stamp": "20261112-102358",
+  "test": "PA2_config_hold_and_disconnect_control",
+  "during_one_session": [
+    {
+      "second": 0,
+      "CRL": 1145323588,
+      "CSR": 0,
+      "status": "pyocd> Core 0 (Cortex-M3):  Halted"
+    },
+    {
+      "second": 1,
+      "CRL": 1145323588,
+      "CSR": 0,
+      "status": "pyocd> Core 0 (Cortex-M3):  Halted"
+    },
+    {
+      "second": 2,
+      "CRL": 1145323588,
+      "CSR": 0,
+      "status": "pyocd> Core 0 (Cortex-M3):  Halted"
+    },
+    {
+      "second": 3,
+      "CRL": 1145323588,
+      "CSR": 0,
+      "status": "pyocd> Core 0 (Cortex-M3):  Halted"
+    },
+    {
+      "second": 4,
+      "CRL": 1145323588,
+      "CSR": 0,
+      "status": "pyocd> Core 0 (Cortex-M3):  Halted"
+    },
+    {
+      "second": 5,
+      "CRL": 1145323588,
+      "CSR": 0,
+      "status": "pyocd> Core 0 (Cortex-M3):  Halted"
+    }
+  ],
+  "before": {
+    "vector": 536866849,
+    "CSR": 201326592,
+    "CRL": 1145324612,
+    "CFGR": 1048586
+  },
+  "CSR_after_clear": 0,
+  "expected_CRL": 1145323588,
+  "first_commands": [
+    {
+      "command": "halt",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Successfully halted device\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x00000004 4",
+      "output": "pyocd> 00000004:  1ffff021                               |...!|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  0c000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444444                               |DDDD|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  0010000a                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021018 4",
+      "output": "pyocd> 40021018:  00004004                               |..@.|\n"
+    },
+    {
+      "command": "write32 0x40021018 0x00004004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  0c000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021024 0x0d000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40010800 0x44444044",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    }
+  ],
+  "after_reconnect": {
+    "status": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running",
+    "vector": 536866849,
+    "CRL": 1145323588,
+    "CSR": 0,
+    "CFGR": 1048586,
+    "APB2ENR": 16388
+  },
+  "restored_GPIO_CRL": 1145324612,
+  "second_commands": [
+    {
+      "command": "status",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x00000004 4",
+      "output": "pyocd> 00000004:  1ffff021                               |...!|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "read32 0x40021024 4",
+      "output": "pyocd> 40021024:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  0010000a                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021018 4",
+      "output": "pyocd> 40021018:  00004004                               |..@.|\n"
+    },
+    {
+      "command": "write32 0x40010800 0x44444444",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40021018 0x00004004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444444                               |DDDD|\n"
+    }
+  ]
+}

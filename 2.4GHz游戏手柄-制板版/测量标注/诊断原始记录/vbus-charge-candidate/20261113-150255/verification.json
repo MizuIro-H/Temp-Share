@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-11-13T15:09:57.757445+08:00",
+  "status": "candidate_only_not_flashed",
+  "policy": "Enable CE after VBUS detection holds for 1500 ms; disable when VBUS detection becomes false. USB configuration/reset/suspend do not gate charging.",
+  "usb_power_budget_compliance": "Not guaranteed for unconfigured or suspended hosts; no whole-device suspend-current acceptance.",
+  "target_access_this_run": false,
+  "flash_performed": false,
+  "hardware_charge_acceptance": false,
+  "tests": {
+    "python_tests": 8,
+    "actual_C_charge_matrix_checks": 160,
+    "actual_C_axis_checks": 32830,
+    "result": "PASS"
+  },
+  "builds": {
+    "gamepad_oled32": "PASS -Werror native Windows task",
+    "gamepad_oled64": "PASS -Werror isolated source copy",
+    "receiver": "PASS native Windows task; complete build directory restored to matching on-device baseline"
+  },
+  "receiver_bin_sha256_after_restore": "f881d74f47de45bc5446f7f7831a6bcaa982a6388899c70d89ac9287775e5172",
+  "last_verified_installed_gamepad": {
+    "bytes": 8452,
+    "sha256": "6e89f44f01ec164ad48d903e1216d20b44736712a358f1edc34ce5b0d28b6f7a",
+    "evidence": "20261113-135209-42024-charger-head-readonly.json; not read again in this run"
+  },
+  "artifacts": {
+    "32": {
+      "files": {
+        "r4_gamepad.bin": {
+          "bytes": 8420,
+          "sha256": "e4a9131473e59b108c99d49a19cdbae3961f047b3d68127c7b83c2d7e637fe2a"
+        },
+        "r4_gamepad.elf": {
+          "bytes": 85728,
+          "sha256": "99dfd10dba00dbd8ac5c03bc01e6bdfb638a147a5a0972ed978c26bcf6249b90"
+        },
+        "r4_gamepad.hex": {
+          "bytes": 23742,
+          "sha256": "f4c7811b7f83d5cb82235553620ed87608ac516e3746b477f6ff54b81bc46264"
+        },
+        "r4_gamepad.map": {
+          "bytes": 19144,
+          "sha256": "d220d1ed3231dbffcbcbfba0608bc0d77cb792aa9eff1c7e02f022a4d7d6d58f"
+        }
+      },
+      "initial_sp": "0x20005000",
+      "reset_handler": "0x8000045",
+      "hex_matches_bin": true,
+      "elf_sections": {
+        "text": 8416,
+        "data": 4,
+        "bss": 1072
+      }
+    },
+    "64": {
+      "files": {
+        "r4_gamepad.bin": {
+          "bytes": 8892,
+          "sha256": "f0bb8fa97a21dfb2f04c86ebbf40cd20d2b8db95a0db6f9bcca6bf991c5afceb"
+        },
+        "r4_gamepad.elf": {
+          "bytes": 87004,
+          "sha256": "3d23847b5241727fc351ca496c396e8ddf6448a17729a80f7f39dd91d2fe6c80"
+        },
+        "r4_gamepad.hex": {
+          "bytes": 25076,
+          "sha256": "1a9410edd5018eb96ddee77ebd07423b858a0331f055e81bb5753b1d1f395700"
+        },
+        "r4_gamepad.map": {
+          "bytes": 19196,
+          "sha256": "f0eb38e69214fca1dbb441de51025ee51d2f58537664fead7f2ed17a3739e1fc"
+        }
+      },
+      "initial_sp": "0x20005000",
+      "reset_handler": "0x8000045",
+      "hex_matches_bin": true,
+      "elf_sections": {
+        "text": 8888,
+        "data": 4,
+        "bss": 1584
+      }
+    }
+  },
+  "next_hardware_gate": "After user-approved flashing/readback: empty battery holder, existing 1k load to system GND, SW38 OFF; check sustained CE permission and BAT output before any cell testing."
+}

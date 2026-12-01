@@ -1,0 +1,96 @@
+{
+  "stamp": "20261112-103851",
+  "test": "PA2_weak_pull_meter_comparison",
+  "error": "RuntimeError('No register value: pyocd> Transfer failed: STLink error (16): AP wait\\n')",
+  "restore_commands": [],
+  "commands": [
+    {
+      "command": "status",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "savemem 0x08000000 8404 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261112-103851-pull-before.bin",
+      "output": "pyocd> Saved 8404 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261112-103851-pull-before.bin\n"
+    },
+    {
+      "command": "read32 0xe0042004 4",
+      "output": "pyocd> e0042004:  00000007                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  00000010                               |....|\n"
+    },
+    {
+      "command": "write32 0xe0042004 0x00000107",
+      "output": ""
+    },
+    {
+      "command": "read32 0xe0042004 4",
+      "output": "pyocd> e0042004:  00000107                               |....|\n"
+    },
+    {
+      "command": "halt",
+      "output": "pyocd> Successfully halted device\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "write32 0x40010c14 0x00000300",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40020008 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03005583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x03005583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03005583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  0010000a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x00100008",
+      "output": "pyocd> Transfer failed: STLink error (20): DP wait\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> Transfer failed: STLink error (16): AP wait\n"
+    },
+    {
+      "command": "reset sysresetreq",
+      "output": "pyocd> Resetting target\n0003860 W Core 0 is not accessible after reset [cortex_m]\n"
+    },
+    {
+      "command": "sleep 1000",
+      "output": ""
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Transfer failed: STLink error (16): AP wait\n"
+    },
+    {
+      "command": "write32 0xe0042004 0x00000007",
+      "output": "pyocd> Transfer failed: STLink error (16): AP wait\n"
+    }
+  ]
+}

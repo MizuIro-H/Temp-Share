@@ -1,0 +1,10 @@
+const t=await eda.dmt_EditorControl.openDocument('48cc1fbec43cb499');await eda.dmt_EditorControl.activateDocument(t);
+await eda.pcb_PrimitiveLine.delete(['b086ac6513ad0507']);
+const v=await eda.pcb_PrimitiveVia.create('USB_VBUS',-94.5,2395,12,24);
+const a=await eda.pcb_PrimitiveLine.create('USB_VBUS',1,-94.5,2449.8,-94.5,2395,10);
+const b=await eda.pcb_PrimitiveLine.create('USB_VBUS',2,-94.5,2395,-111.79,1936.64,10);
+const d=await eda.pcb_Drc.check(true,false,true); const out={};
+(function w(n,p){ if(Array.isArray(n)) return n.forEach(x=>w(x,p)); if(n&&n.list) return w(n.list,(p?p+'/':'')+n.name);
+ if(n&&n.errorType){(out[p]=out[p]||[]).push((n.obj1?.suffix||'')+' | '+(n.obj2?.suffix||''));}})(d,'');
+for(const k in out) if(k.startsWith('Connection Error/GND')) out[k]=out[k].length;
+return JSON.stringify({ids:[v.getState_PrimitiveId(),a.getState_PrimitiveId(),b.getState_PrimitiveId()],out});

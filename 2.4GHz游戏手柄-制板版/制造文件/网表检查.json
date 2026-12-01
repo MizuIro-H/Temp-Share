@@ -1,0 +1,324 @@
+{
+  "componentCount": 89,
+  "pcbComponentCount": 89,
+  "referenceDifferences": {
+    "missingOnPcb": [],
+    "extraOnPcb": []
+  },
+  "namedNetDifferences": {},
+  "unnamedConnectivityEqual": true,
+  "componentPadNetDifferences": [],
+  "criticalPinDifferences": [],
+  "ordinaryPartsWithout0805": [],
+  "supplierPartDifferences": [],
+  "schematicErrors": [],
+  "schematicWarnings": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e5725",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "U14($1I14)"
+        },
+        {
+          "primitiveId": "e48647",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "USB2($1I87)"
+        },
+        {
+          "primitiveId": "e49562",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "D2($1I95)"
+        },
+        {
+          "primitiveId": "2095ad042f8b47a1",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "D3($1I102)"
+        },
+        {
+          "primitiveId": "5e3bb81cc7ec0ea9",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C1($1I103)"
+        },
+        {
+          "primitiveId": "976abc03e9cf7f93",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C2($1I104)"
+        },
+        {
+          "primitiveId": "6ff61eb644c084f7",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C3($1I105)"
+        },
+        {
+          "primitiveId": "e49e01fbfd10ac1a",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C4($1I106)"
+        },
+        {
+          "primitiveId": "df6176a7fdfa2469",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C60($1I113)"
+        },
+        {
+          "primitiveId": "ffe7dede6e474003",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C62($1I114)"
+        },
+        {
+          "primitiveId": "6ea4672e305af24e",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C63($1I115)"
+        },
+        {
+          "primitiveId": "1125aea178c51311",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C77($1I116)"
+        },
+        {
+          "primitiveId": "e5ede7d25a69d607",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C78($1I117)"
+        },
+        {
+          "primitiveId": "7fca70cf10936374",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C79($1I118)"
+        },
+        {
+          "primitiveId": "19f025f147695995",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C81($1I119)"
+        },
+        {
+          "primitiveId": "f3242ec6f3525303",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C80($1I120)"
+        },
+        {
+          "primitiveId": "58502f205efc7260",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C76($1I121)"
+        },
+        {
+          "primitiveId": "e612",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R1($1I122)"
+        },
+        {
+          "primitiveId": "e636",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R2($1I123)"
+        },
+        {
+          "primitiveId": "e1184",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R3($1I124)"
+        },
+        {
+          "primitiveId": "e1208",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R4($1I125)"
+        },
+        {
+          "primitiveId": "e17469",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R21($1I126)"
+        },
+        {
+          "primitiveId": "e17699",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R22($1I127)"
+        },
+        {
+          "primitiveId": "e38085",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R24($1I128)"
+        },
+        {
+          "primitiveId": "e38109",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R25($1I129)"
+        },
+        {
+          "primitiveId": "e41054",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R26($1I130)"
+        },
+        {
+          "primitiveId": "e42795",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R27($1I131)"
+        },
+        {
+          "primitiveId": "e46145",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R29($1I132)"
+        },
+        {
+          "primitiveId": "e46169",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R30($1I133)"
+        },
+        {
+          "primitiveId": "e46369",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R32($1I134)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "e49200",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R35($1I135)"
+        },
+        {
+          "primitiveId": "e49224",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R36($1I136)"
+        },
+        {
+          "primitiveId": "0410e57d0f3f48bc",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R38($1I137)"
+        },
+        {
+          "primitiveId": "71b8844410c94385",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R37($1I138)"
+        },
+        {
+          "primitiveId": "a386b619517b4ed6",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R40($1I139)"
+        },
+        {
+          "primitiveId": "e99a622e2ed644ae",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R41($1I140)"
+        },
+        {
+          "primitiveId": "1e04320379ae4f22",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R39($1I141)"
+        },
+        {
+          "primitiveId": "e41125",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "LED1($1I142)"
+        },
+        {
+          "primitiveId": "e41171",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "LED2($1I143)"
+        },
+        {
+          "primitiveId": "e42745",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "LED3($1I144)"
+        },
+        {
+          "primitiveId": "bfa6476c9c2749eb",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R43($1I147)"
+        },
+        {
+          "primitiveId": "afaa38a1f29b4493",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C82($1I148)"
+        },
+        {
+          "primitiveId": "e25732",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "SW15($1I149)"
+        },
+        {
+          "primitiveId": "d687beaab66d4a04",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C66($1I150)"
+        },
+        {
+          "primitiveId": "a1ce9544475e44d7",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C67($1I151)"
+        },
+        {
+          "primitiveId": "4136c92bcb024ba0",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R42($1I152)"
+        },
+        {
+          "primitiveId": "58ee9ce25f384981",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R44($1I153)"
+        },
+        {
+          "primitiveId": "1c02ce177fe04a71",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C83($1I156)"
+        },
+        {
+          "primitiveId": "2ca1b1412a4c4bcf",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C84($1I157)"
+        },
+        {
+          "primitiveId": "4335c5b13e164143",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "C85($1I158)"
+        },
+        {
+          "primitiveId": "10d2b7f549514658",
+          "sheet": "0e0ea09fcf8e979c",
+          "name": "R45($1I159)"
+        }
+      ]
+    }
+  ],
+  "pcbDrc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1793706488527,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "ratlineCount": 0,
+  "boardThicknessMm": 0.8000000002,
+  "passed": true
+}

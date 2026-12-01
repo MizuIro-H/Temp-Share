@@ -1,0 +1,135 @@
+{
+  "test": "usb_lines_no_target_writes",
+  "samples": [
+    {
+      "sample": 0,
+      "GPIOA_CRH": "0x888444b2",
+      "GPIOA_IDR": "0x0000d6e0",
+      "DM_PA11_digital": 0,
+      "DP_PA12_digital": 1,
+      "PA11_config_nibble": 4,
+      "PA12_config_nibble": 4,
+      "USB_CNTR": "0x00000008",
+      "USB_ISTR": "0x00000100",
+      "USB_FNR": "0x00008000",
+      "seen_reset": 1,
+      "suspended": 1,
+      "configured": 0
+    },
+    {
+      "sample": 1,
+      "GPIOA_CRH": "0x888444b2",
+      "GPIOA_IDR": "0x0000d6e0",
+      "DM_PA11_digital": 0,
+      "DP_PA12_digital": 1,
+      "PA11_config_nibble": 4,
+      "PA12_config_nibble": 4,
+      "USB_CNTR": "0x00000008",
+      "USB_ISTR": "0x00000100",
+      "USB_FNR": "0x00008000",
+      "seen_reset": 1,
+      "suspended": 1,
+      "configured": 0
+    },
+    {
+      "sample": 2,
+      "GPIOA_CRH": "0x888444b2",
+      "GPIOA_IDR": "0x0000d6e0",
+      "DM_PA11_digital": 0,
+      "DP_PA12_digital": 1,
+      "PA11_config_nibble": 4,
+      "PA12_config_nibble": 4,
+      "USB_CNTR": "0x00000008",
+      "USB_ISTR": "0x00000100",
+      "USB_FNR": "0x00008000",
+      "seen_reset": 1,
+      "suspended": 1,
+      "configured": 0
+    }
+  ],
+  "requested_target_writes": false,
+  "status_before": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n",
+  "status_after": "pyocd> Core 0 (Cortex-M3):  Running\n",
+  "commands": [
+    {
+      "command": "status",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x40010804 4",
+      "output": "pyocd> 40010804:  888444b2                               |..D.|\n"
+    },
+    {
+      "command": "read32 0x40010808 4",
+      "output": "pyocd> 40010808:  0000d6e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c40 4",
+      "output": "pyocd> 40005c40:  00000008                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c44 4",
+      "output": "pyocd> 40005c44:  00000100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c48 4",
+      "output": "pyocd> 40005c48:  00008000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010804 4",
+      "output": "pyocd> 40010804:  888444b2                               |..D.|\n"
+    },
+    {
+      "command": "read32 0x40010808 4",
+      "output": "pyocd> 40010808:  0000d6e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c40 4",
+      "output": "pyocd> 40005c40:  00000008                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c44 4",
+      "output": "pyocd> 40005c44:  00000100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c48 4",
+      "output": "pyocd> 40005c48:  00008000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010804 4",
+      "output": "pyocd> 40010804:  888444b2                               |..D.|\n"
+    },
+    {
+      "command": "read32 0x40010808 4",
+      "output": "pyocd> 40010808:  0000d6e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c40 4",
+      "output": "pyocd> 40005c40:  00000008                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c44 4",
+      "output": "pyocd> 40005c44:  00000100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c48 4",
+      "output": "pyocd> 40005c48:  00008000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    }
+  ]
+}

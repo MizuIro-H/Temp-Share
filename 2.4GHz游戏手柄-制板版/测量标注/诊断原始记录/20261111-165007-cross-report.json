@@ -1,0 +1,2058 @@
+{
+  "stamp": "20261111-165007",
+  "test": "ADC1_ADC2_crosscheck",
+  "initial_status": "Connected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running",
+  "temporary_writes_started": true,
+  "clock": {
+    "RCC_CR": 21891,
+    "RCC_CFGR": 32768
+  },
+  "vref_before": [
+    1502,
+    1501,
+    1501,
+    1501,
+    1501
+  ],
+  "external_channels": {
+    "PA2": {
+      "ADC1": [
+        2031,
+        2235,
+        2173,
+        2129,
+        2104
+      ],
+      "ADC2": [
+        1825,
+        2249,
+        2152,
+        2109,
+        2092
+      ]
+    },
+    "PA0": {
+      "ADC1": [
+        2080,
+        2074,
+        2077,
+        2072,
+        2073
+      ],
+      "ADC2": [
+        2076,
+        2072,
+        2072,
+        2071,
+        2073
+      ]
+    },
+    "PA1": {
+      "ADC1": [
+        2085,
+        2077,
+        2074,
+        2072,
+        2071
+      ],
+      "ADC2": [
+        2076,
+        2073,
+        2071,
+        2069,
+        2071
+      ]
+    },
+    "PA3": {
+      "ADC1": [
+        2091,
+        2082,
+        2074,
+        2083,
+        2079
+      ],
+      "ADC2": [
+        2078,
+        2073,
+        2080,
+        2075,
+        2074
+      ]
+    },
+    "PA4": {
+      "ADC1": [
+        2107,
+        2091,
+        2071,
+        2126,
+        2106
+      ],
+      "ADC2": [
+        2085,
+        2045,
+        2285,
+        2158,
+        2104
+      ]
+    }
+  },
+  "vref_after": [
+    1501,
+    1502,
+    1501,
+    1501,
+    1501
+  ],
+  "expected_PA2_if_3_02V_and_VDDA_3_28V": 3770,
+  "median_PA2": {
+    "ADC1": 2129,
+    "ADC2": 2109
+  },
+  "restore_attempted": true,
+  "restored": {
+    "status": "pyocd> Core 0 (Cortex-M3):  Running",
+    "flash_unchanged": true,
+    "sha256": "f67f21fbecf4808b4c8a3abae5eb8169ce17cbd322957f5053728c6eaa11232b",
+    "rcc_cr": 16995715,
+    "rcc_cfgr": 1934346,
+    "GPIOB_ODR": 40187
+  },
+  "commands": [
+    {
+      "command": "status",
+      "output": "Connected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "savemem 0x08000000 8404 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-165007-cross-pre.bin",
+      "output": "pyocd> Saved 8404 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-165007-cross-pre.bin\n"
+    },
+    {
+      "command": "read32 0xe0042004 4",
+      "output": "pyocd> e0042004:  00000007                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bcfb                               |....|\n"
+    },
+    {
+      "command": "write32 0xe0042004 0x00000107",
+      "output": ""
+    },
+    {
+      "command": "read32 0xe0042004 4",
+      "output": "pyocd> e0042004:  00000107                               |....|\n"
+    },
+    {
+      "command": "halt",
+      "output": "pyocd> Successfully halted device\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "write32 0x40010c14 0x00000300",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40020008 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x01035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8408",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x00025583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  00005583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x00008000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021018 4",
+      "output": "pyocd> 40021018:  0000421d                               |..B.|\n"
+    },
+    {
+      "command": "write32 0x40021018 0x0000461d",
+      "output": ""
+    },
+    {
+      "command": "read32 0x4002100c 4",
+      "output": "pyocd> 4002100c:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x4002100c 0x00000600",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4002100c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40010800 0x88600000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012404 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4001240c 0x00e00000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012410 0x00007fff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4001242c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012430 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00800001",
+      "output": ""
+    },
+    {
+      "command": "sleep 10",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00800009",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012408 4",
+      "output": "pyocd> 40012408:  00800001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012408 0x00800005",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012408 4",
+      "output": "pyocd> 40012408:  00800001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012408 0x009e0001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012804 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4001280c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012810 0x00007fff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4001282c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012830 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "sleep 10",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x00000009",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012808 4",
+      "output": "pyocd> 40012808:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012808 0x00000005",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012808 4",
+      "output": "pyocd> 40012808:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012808 0x001e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  00005583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  00008000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005de                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000007d0                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000030b                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000007ef                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000721                               |...!|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000008bb                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  000008c9                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000087d                               |...}|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000868                               |...h|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000851                               |...Q|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000083d                               |...=|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000838                               |...8|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000002",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000002                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000082c                               |...,|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000082b                               |...+|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000820                               |... |\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000820                               |... |\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000081c                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000081a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000818                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000081d                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000818                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000818                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000817                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000819                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000819                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000840                               |...@|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000820                               |... |\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000825                               |...%|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000081c                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000081d                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000819                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000081a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000817                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000818                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000815                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000817                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000001                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000817                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000849                               |...I|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000820                               |... |\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000082b                               |...+|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000081e                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000822                               |...\"|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000819                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000081a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000820                               |... |\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000823                               |...#|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000081b                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000081f                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000003",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000003                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000081a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000086f                               |...o|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000081e                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000083b                               |...;|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000825                               |...%|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000082b                               |...+|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  000007fd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  00000817                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  000008ed                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000084e                               |...N|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  0000086e                               |...n|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  0000083a                               |...:|\n"
+    },
+    {
+      "command": "write32 0x40012834 0x00000004",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012834 4",
+      "output": "pyocd> 40012834:  00000004                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012800 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012808 0x005e0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012800 4",
+      "output": "pyocd> 40012800:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001284c 4",
+      "output": "pyocd> 4001284c:  00000838                               |...8|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005de                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012434 0x00000011",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012434 4",
+      "output": "pyocd> 40012434:  00000011                               |....|\n"
+    },
+    {
+      "command": "write32 0x40012400 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40012408 0x00de0001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40012400 4",
+      "output": "pyocd> 40012400:  00000012                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001244c 4",
+      "output": "pyocd> 4001244c:  000005dd                               |....|\n"
+    },
+    {
+      "command": "reset sysresetreq",
+      "output": "pyocd> Resetting target\n"
+    },
+    {
+      "command": "sleep 1000",
+      "output": ""
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "write32 0xe0042004 0x00000007",
+      "output": ""
+    },
+    {
+      "command": "savemem 0x08000000 8404 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-165007-cross-post.bin",
+      "output": "pyocd> Saved 8404 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-165007-cross-post.bin\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  00009cfb                               |....|\n"
+    }
+  ]
+}

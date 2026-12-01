@@ -1,0 +1,76 @@
+{
+  "stamp": "20261112-144950",
+  "test": "user_holding_L3_readonly",
+  "samples": [
+    {
+      "GPIOA_IDR": 55008,
+      "GPIOB_IDR": 49147,
+      "L3_pin_high": true,
+      "RIGHT_pin_high": true,
+      "btn_state": 0,
+      "firmware_L3_pressed": false,
+      "firmware_RIGHT_pressed": false
+    },
+    {
+      "GPIOA_IDR": 38624,
+      "GPIOB_IDR": 49147,
+      "L3_pin_high": true,
+      "RIGHT_pin_high": true,
+      "btn_state": 0,
+      "firmware_L3_pressed": false,
+      "firmware_RIGHT_pressed": false
+    },
+    {
+      "GPIOA_IDR": 55008,
+      "GPIOB_IDR": 49147,
+      "L3_pin_high": true,
+      "RIGHT_pin_high": true,
+      "btn_state": 0,
+      "firmware_L3_pressed": false,
+      "firmware_RIGHT_pressed": false
+    }
+  ],
+  "status": "pyocd> Core 0 (Cortex-M3):  Running",
+  "commands": [
+    {
+      "command": "read32 0x40010808 4",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> 40010808:  0000d6e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c08 4",
+      "output": "pyocd> 40010c08:  0000bffb                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001dc 4",
+      "output": "pyocd> 200001dc:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010808 4",
+      "output": "pyocd> 40010808:  000096e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c08 4",
+      "output": "pyocd> 40010c08:  0000bffb                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001dc 4",
+      "output": "pyocd> 200001dc:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010808 4",
+      "output": "pyocd> 40010808:  0000d6e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c08 4",
+      "output": "pyocd> 40010c08:  0000bffb                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001dc 4",
+      "output": "pyocd> 200001dc:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    }
+  ]
+}

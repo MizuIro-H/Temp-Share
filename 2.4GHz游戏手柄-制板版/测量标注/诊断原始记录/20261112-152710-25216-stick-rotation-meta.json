@@ -1,0 +1,148 @@
+{
+  "stamp": "20261112-152710",
+  "test": "stick_rotation_readonly",
+  "requested_seconds": 300,
+  "marks": [
+    {
+      "t": 5080.7325551,
+      "label": "rotation_left_then_right_begin"
+    }
+  ],
+  "usb_file": "E:\\GitHub\\MZIR-s-odd-ideas\\Embedded-YueQian\\Sect-3\\Project3\\2.4GHz\u6e38\u620f\u624b\u67c4-\u5236\u677f\u7248\\\u6d4b\u91cf\u6807\u6ce8\\\u8bca\u65ad\u539f\u59cb\u8bb0\u5f55\\20261112-152710-25216-stick-rotation-usb.jsonl",
+  "adc_file": "E:\\GitHub\\MZIR-s-odd-ideas\\Embedded-YueQian\\Sect-3\\Project3\\2.4GHz\u6e38\u620f\u624b\u67c4-\u5236\u677f\u7248\\\u6d4b\u91cf\u6807\u6ce8\\\u8bca\u65ad\u539f\u59cb\u8bb0\u5f55\\20261112-152710-25216-stick-rotation-adc.jsonl",
+  "connected_indices": [
+    0
+  ],
+  "index": 0,
+  "symbols": {
+    "ms_ticks": 536871180,
+    "axes": 536871392,
+    "adc_raw": 536871456
+  },
+  "vector": 134217797,
+  "flash_dump_file": "C:\\Users\\mizuiroh\\AppData\\Local\\hermes\\cache\\scratch\\20261112-152710-25216-stick-rotation-flash.bin",
+  "flash_match": true,
+  "flash_sha256": "f67f21fbecf4808b4c8a3abae5eb8169ce17cbd322957f5053728c6eaa11232b",
+  "axes_before": [
+    {
+      "center": 2279,
+      "span_lo": 2279,
+      "span_hi": 1816,
+      "invert": 0
+    },
+    {
+      "center": 2060,
+      "span_lo": 2060,
+      "span_hi": 2035,
+      "invert": 0
+    },
+    {
+      "center": 2383,
+      "span_lo": 1500,
+      "span_hi": 1500,
+      "invert": 0
+    },
+    {
+      "center": 1880,
+      "span_lo": 1880,
+      "span_hi": 2215,
+      "invert": 0
+    }
+  ],
+  "monotonic_start": 5028.3167706,
+  "monotonic_end": 5328.3277926,
+  "axes_after": [
+    {
+      "center": 2279,
+      "span_lo": 2279,
+      "span_hi": 1816,
+      "invert": 0
+    },
+    {
+      "center": 2060,
+      "span_lo": 2060,
+      "span_hi": 2035,
+      "invert": 0
+    },
+    {
+      "center": 2383,
+      "span_lo": 2383,
+      "span_hi": 1712,
+      "invert": 0
+    },
+    {
+      "center": 1880,
+      "span_lo": 1880,
+      "span_hi": 2215,
+      "invert": 0
+    }
+  ],
+  "swd_commands_tail": [
+    {
+      "command": "read32 0x200001e4 4",
+      "output": "pyocd> 200001e4:  000008e7                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001e8 4",
+      "output": "pyocd> 200001e8:  00000718                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001ec 4",
+      "output": "pyocd> 200001ec:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001f0 4",
+      "output": "pyocd> 200001f0:  0000080c                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001f4 4",
+      "output": "pyocd> 200001f4:  0000080c                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001f8 4",
+      "output": "pyocd> 200001f8:  000007f3                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001fc 4",
+      "output": "pyocd> 200001fc:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000200 4",
+      "output": "pyocd> 20000200:  0000094f                               |...O|\n"
+    },
+    {
+      "command": "read32 0x20000204 4",
+      "output": "pyocd> 20000204:  0000094f                               |...O|\n"
+    },
+    {
+      "command": "read32 0x20000208 4",
+      "output": "pyocd> 20000208:  000006b0                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000020c 4",
+      "output": "pyocd> 2000020c:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000210 4",
+      "output": "pyocd> 20000210:  00000758                               |...X|\n"
+    },
+    {
+      "command": "read32 0x20000214 4",
+      "output": "pyocd> 20000214:  00000758                               |...X|\n"
+    },
+    {
+      "command": "read32 0x20000218 4",
+      "output": "pyocd> 20000218:  000008a7                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000021c 4",
+      "output": "pyocd> 2000021c:  00000000                               |....|\n"
+    }
+  ],
+  "adc_thread_finished": true,
+  "counts": {
+    "usb": 37500,
+    "adc": 6001,
+    "usb_errors": 0
+  }
+}

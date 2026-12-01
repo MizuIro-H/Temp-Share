@@ -1,0 +1,69 @@
+{
+  "name": "遥控手柄——集成pd充电",
+  "owner_uuid": "8c53d6c6075a44339d429ed34c5791de",
+  "creator_uuid": "8c53d6c6075a44339d429ed34c5791de",
+  "created_at": "2026-10-23 19:02:07",
+  "updated_at": "2026-10-23 19:02:07",
+  "modifier_uuid": "8c53d6c6075a44339d429ed34c5791de",
+  "content": "\n\n# 原理图设计\n## 升降压电路\n- 单节18650锂电池电压3.7V,后续电路需要稳定的3.3V电压输出。考虑到LDO需要的压降和电池电压波动，故先升压后减压输出\n- 此处列举电路原理图与升压芯片（[tc3608h](https://www.semiee.com/file2/4c0b569e42f0cf2925873c34a1432c67/FM/FM-TC3608H._.pdf)）layout规范\n\n![PixPin_2025-08-28_23-56-47.png](https://image.lceda.cn/oshwhub/pullImage/1033fc2d46564363b43005c621e15e58.png)\n## PD充电电路\n- 使用ch224aPD诱骗芯片，该芯片支持PD3.2EPR、AVS、PPS、SPR协议及BC1.2等升压快充协议\n- 亦可通过C口直接下拉5.1k电阻实现5V电压输入（更简便）\n - [锂电池充电保护芯片为TP4056](https://www.semiee.com/file2/91b4d70af0c492b2608f350030edf499/TopPower/TopPower-TP4056X.pdf)\n\n***充电指示灯***\n![PixPin_2025-08-07_22-34-30.png](https://image.lceda.cn/oshwhub/pullImage/c205d4b8fc164c9c99da017a278b5bee.png)\n***充电过热保护电路设计依据***\n![PixPin_2025-08-07_22-57-13.png](https://image.lceda.cn/oshwhub/pullImage/a74fd202eb6d40a38e7090f0b900bceb.png)\n\n![PixPin_2025-08-29_00-18-56.png](https://image.lceda.cn/oshwhub/pullImage/458ad6dd1db24110a983f6a6b8d32a91.png)",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  },
+  "profile": {
+    "boards": {
+      "c9272651165776a2": {
+        "uuid": "c9272651165776a2",
+        "title": "手柄",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "2a35f8ad5adb446dbedaf1490a7ca748": {
+        "uuid": "2a35f8ad5adb446dbedaf1490a7ca748",
+        "name": "Schematic",
+        "board": "c9272651165776a2",
+        "version": "1756398205000",
+        "updateTime": 1756398205000
+      }
+    },
+    "sheets": {
+      "4972e175be134b7899d7693b652d417e": {
+        "uuid": "4972e175be134b7899d7693b652d417e",
+        "title": "手柄",
+        "schematic_uuid": "2a35f8ad5adb446dbedaf1490a7ca748",
+        "zIndex": 1,
+        "version": "1756398205000",
+        "updateTime": 1756398205000
+      }
+    },
+    "pcbs": {
+      "90e414344cb54e21b133d0f18c66276d": {
+        "uuid": "90e414344cb54e21b133d0f18c66276d",
+        "title": "手柄pcb",
+        "board": "c9272651165776a2",
+        "parent_uuid": "",
+        "version": "1793527889918",
+        "updateTime": 1793527889918
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "8c53d6c6075a44339d429ed34c5791de"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

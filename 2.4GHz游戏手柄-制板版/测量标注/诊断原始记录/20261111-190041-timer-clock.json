@@ -1,0 +1,1054 @@
+{
+  "stamp": "20261111-190041",
+  "test": "TIM2_host_clock_measurement",
+  "measurements": [
+    {
+      "name": "original_running",
+      "before": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Running",
+        "CR": 16995715,
+        "CFGR": 1934346,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "after": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Running",
+        "CR": 16995715,
+        "CFGR": 1934346,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "host_seconds": 1.2053420000011101,
+      "counter_start": 0,
+      "counter_end": 491,
+      "timer_counts": 491,
+      "timer_input_hz": 3258826.1256941035,
+      "estimated_hclk_hz": 3258826.1256941035,
+      "configured_adc_clock_hz": 543137.6876156839,
+      "ms_ticks_delta": 55
+    },
+    {
+      "name": "original_halted",
+      "before": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 16995715,
+        "CFGR": 1934346,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "after": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 16995715,
+        "CFGR": 1934346,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "host_seconds": 1.2045033500007776,
+      "counter_start": 0,
+      "counter_end": 490,
+      "timer_counts": 490,
+      "timer_input_hz": 3254453.3811362744,
+      "estimated_hclk_hz": 3254453.3811362744,
+      "configured_adc_clock_hz": 542408.8968560457,
+      "ms_ticks_delta": 0
+    },
+    {
+      "name": "HSI_direct_halted",
+      "before": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 50550147,
+        "CFGR": 1934336,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "after": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 50550147,
+        "CFGR": 1934336,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "host_seconds": 1.2047316000007413,
+      "counter_start": 1,
+      "counter_end": 1207,
+      "timer_counts": 1206,
+      "timer_input_hz": 8008422.788938269,
+      "estimated_hclk_hz": 8008422.788938269,
+      "configured_adc_clock_hz": 1334737.1314897116,
+      "ms_ticks_delta": 0
+    },
+    {
+      "name": "HSE_direct_halted",
+      "before": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 16995715,
+        "CFGR": 1934341,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "after": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 16995715,
+        "CFGR": 1934341,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "host_seconds": 1.2052008500013471,
+      "counter_start": 0,
+      "counter_end": 13,
+      "timer_counts": 13,
+      "timer_input_hz": 86292.67063650324,
+      "estimated_hclk_hz": 86292.67063650324,
+      "configured_adc_clock_hz": 14382.11177275054,
+      "ms_ticks_delta": 0
+    },
+    {
+      "name": "PLL_HSI_div2_x9",
+      "before": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 50550147,
+        "CFGR": 1868810,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "after": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 50550147,
+        "CFGR": 1868810,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "host_seconds": 1.2043823500016515,
+      "counter_start": 7,
+      "counter_end": 5433,
+      "timer_counts": 5426,
+      "timer_input_hz": 36041710.50824556,
+      "estimated_hclk_hz": 36041710.50824556,
+      "configured_adc_clock_hz": 6006951.75137426,
+      "ms_ticks_delta": 0
+    },
+    {
+      "name": "PLL_HSE_x9",
+      "before": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 16995715,
+        "CFGR": 1934346,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "after": {
+        "status": "pyocd> Core 0 (Cortex-M3):  Halted",
+        "CR": 16995715,
+        "CFGR": 1934346,
+        "APB1EN": 1,
+        "GPIOA_CRL": 2287992832
+      },
+      "host_seconds": 1.2043844500003615,
+      "counter_start": 0,
+      "counter_end": 490,
+      "timer_counts": 490,
+      "timer_input_hz": 3254774.669333221,
+      "estimated_hclk_hz": 3254774.669333221,
+      "configured_adc_clock_hz": 542462.4448888701,
+      "ms_ticks_delta": 0
+    }
+  ],
+  "pll_locks": {
+    "PLL_HSI_div2_x9": {
+      "CR": 50550147,
+      "locked": true
+    },
+    "PLL_HSE_x9": {
+      "CR": 50550147,
+      "locked": true
+    }
+  },
+  "initial": {
+    "status": "pyocd> Core 0 (Cortex-M3):  Running",
+    "CR": 16995715,
+    "CFGR": 1934346,
+    "APB1EN": 0,
+    "GPIOA_CRL": 2287992832
+  },
+  "restored": {
+    "status": "pyocd> Core 0 (Cortex-M3):  Running",
+    "CR": 16995715,
+    "CFGR": 1934346,
+    "APB1EN": 0,
+    "GPIOA_CRL": 2287992832,
+    "flash_unchanged": true,
+    "sha256": "f67f21fbecf4808b4c8a3abae5eb8169ce17cbd322957f5053728c6eaa11232b"
+  },
+  "restore_commands": [
+    {
+      "command": "savemem 0x08000000 8404 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-190041-timer-after.bin",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Saved 8404 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-190041-timer-after.bin\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    }
+  ],
+  "commands": [
+    {
+      "command": "savemem 0x08000000 8404 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-190041-timer-before.bin",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Saved 8404 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261111-190041-timer-before.bin\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "read32 0xe0042004 4",
+      "output": "pyocd> e0042004:  00000007                               |....|\n"
+    },
+    {
+      "command": "write32 0xe0042004 0x00000107",
+      "output": ""
+    },
+    {
+      "command": "read32 0xe0042004 4",
+      "output": "pyocd> e0042004:  00000107                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x4002101c 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021010 4",
+      "output": "pyocd> 40021010:  00000000                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021010 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40021010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40000000 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000000c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000020 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000028 0x00001f3f",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000002c 0x0000ffff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000014 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000024 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000000 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000a70                               |...p|\n"
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  000001eb                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa7                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000000 4",
+      "output": "pyocd> 40000000:  00000001                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "halt",
+      "output": "pyocd> Successfully halted device\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40000000 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000000c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000020 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000028 0x00001f3f",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000002c 0x0000ffff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000014 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000024 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000000 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  000001ea                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000000 4",
+      "output": "pyocd> 40000000:  00000001                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x01035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8408",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40000000 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000000c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000020 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000028 0x00001f3f",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000002c 0x0000ffff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000014 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000024 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000000 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  000004b7                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000000 4",
+      "output": "pyocd> 40000000:  00000001                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x01035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8401",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8405                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8405                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40000000 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000000c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000020 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000028 0x00001f3f",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000002c 0x0000ffff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000014 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000024 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000000 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  0000000d                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000000 4",
+      "output": "pyocd> 40000000:  00000001                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8405                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8405                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8404",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x00035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  00035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001c8400",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  00035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x01035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c8400                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001c8402",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c840a                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40000000 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000000c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000020 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000028 0x00001f3f",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000002c 0x0000ffff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000014 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000024 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000000 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00000007                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00001539                               |...9|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000000 4",
+      "output": "pyocd> 40000000:  00000001                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c840a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001c8408",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c8400                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c8400                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001c8400",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c8400                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x02035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  00035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001c8400                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8400",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  00035583                               |..U.|\n"
+    },
+    {
+      "command": "write32 0x40021000 0x01035583",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8402",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "write32 0x40000000 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000000c 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000020 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000028 0x00001f3f",
+      "output": ""
+    },
+    {
+      "command": "write32 0x4000002c 0x0000ffff",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000014 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000010 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000024 0x00000000",
+      "output": ""
+    },
+    {
+      "command": "write32 0x40000000 0x00000001",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000024 4",
+      "output": "pyocd> 40000024:  000001ea                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00000aa8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40000000 4",
+      "output": "pyocd> 40000000:  00000001                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Halted\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  01035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x4002101c 4",
+      "output": "pyocd> 4002101c:  00000001                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  88600000                               |.`..|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021004 0x001d8408",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d8400                               |....|\n"
+    },
+    {
+      "command": "reset",
+      "output": "pyocd> Resetting target\n"
+    },
+    {
+      "command": "sleep 500",
+      "output": ""
+    },
+    {
+      "command": "write32 0xe0042004 0x00000007",
+      "output": ""
+    }
+  ]
+}

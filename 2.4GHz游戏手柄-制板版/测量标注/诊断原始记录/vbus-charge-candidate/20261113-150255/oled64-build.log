@@ -1,0 +1,19 @@
+GCC: C:\Users\mizuiroh\Applications\Arm-GNU-Toolchain\bin\arm-none-eabi-gcc.exe
+mingw32-make: Entering directory 'C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-vbus-charge-20261113-150255/oled64/gamepad'
+mkdir -p build
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -g -std=c11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -ffreestanding -fno-common -fno-tree-loop-distribute-patterns -Isrc -I../common -c ../common/startup.c -o build/startup.o
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -g -std=c11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -ffreestanding -fno-common -fno-tree-loop-distribute-patterns -Isrc -I../common -c ../common/sys.c -o build/sys.o
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -g -std=c11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -ffreestanding -fno-common -fno-tree-loop-distribute-patterns -Isrc -I../common -c ../common/usb_hid.c -o build/usb_hid.o
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -g -std=c11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -ffreestanding -fno-common -fno-tree-loop-distribute-patterns -Isrc -I../common -c ../common/nrf24.c -o build/nrf24.o
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -g -std=c11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -ffreestanding -fno-common -fno-tree-loop-distribute-patterns -Isrc -I../common -c src/main.c -o build/main.o
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Os -g -std=c11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -ffreestanding -fno-common -fno-tree-loop-distribute-patterns -Isrc -I../common -c src/oled.c -o build/oled.o
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -nostdlib -T ../common/stm32f103c8.ld -Wl,--gc-sections -Wl,-Map=build/r4_gamepad.map -Wl,--print-memory-usage build/startup.o build/sys.o build/usb_hid.o build/nrf24.o build/main.o build/oled.o -lgcc -o build/r4_gamepad.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:        8892 B        64 KB     13.57%
+             RAM:        1592 B        20 KB      7.77%
+arm-none-eabi-size build/r4_gamepad.elf
+   text	   data	    bss	    dec	    hex	filename
+   8888	      4	   1584	  10476	   28ec	build/r4_gamepad.elf
+arm-none-eabi-objcopy -O binary build/r4_gamepad.elf build/r4_gamepad.bin
+arm-none-eabi-objcopy -O ihex build/r4_gamepad.elf build/r4_gamepad.hex
+mingw32-make: Leaving directory 'C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-vbus-charge-20261113-150255/oled64/gamepad'

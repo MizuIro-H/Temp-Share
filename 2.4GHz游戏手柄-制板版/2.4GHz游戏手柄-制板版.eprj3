@@ -1,0 +1,77 @@
+{
+  "name": "2.4GHz游戏手柄-制板版",
+  "owner_uuid": "8c53d6c6075a44339d429ed34c5791de",
+  "creator_uuid": "8c53d6c6075a44339d429ed34c5791de",
+  "created_at": "2026-10-22 09:12:43",
+  "updated_at": "2026-11-03 00:43:12",
+  "modifier_uuid": "8c53d6c6075a44339d429ed34c5791de",
+  "content": "R4：USB缓启动、局部布线简化及制造交付复核完成；严格DRC和网表检查通过。支持不装电池进行USB供电验证；固件和实物尚未验证。",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "0e0ea09fcf8e979c",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "bd72e270c3001dfb": {
+        "uuid": "bd72e270c3001dfb",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "22fdce38fbcbaec4": {
+        "uuid": "22fdce38fbcbaec4",
+        "name": "Schematic1",
+        "board": "bd72e270c3001dfb",
+        "source": "",
+        "version": "1793799187375",
+        "updateTime": 1793799187375
+      }
+    },
+    "sheets": {
+      "0e0ea09fcf8e979c": {
+        "uuid": "0e0ea09fcf8e979c",
+        "title": "P1",
+        "schematic_uuid": "22fdce38fbcbaec4",
+        "zIndex": 93,
+        "version": "1793799187375",
+        "updateTime": 1793799187375
+      }
+    },
+    "pcbs": {
+      "48cc1fbec43cb499": {
+        "uuid": "48cc1fbec43cb499",
+        "title": "PCB1",
+        "board": "bd72e270c3001dfb",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1793854938602",
+        "updateTime": 1793854938602
+      }
+    },
+    "panels": {
+      "ff5e9ec16912a699": {
+        "uuid": "ff5e9ec16912a699",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "8c53d6c6075a44339d429ed34c5791de"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "0e0ea09fcf8e979c",
+    "settings": {}
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "revision": "R3",
+  "freshCopyOfDelivery": true,
+  "savedSourceMatchesCheckedStage": true,
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1793677108572,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "ratlines": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "componentCount": 84,
+  "activePourBorders": [
+    "405e5c73137c49fb",
+    "4f065dcc8186cf55"
+  ],
+  "fillOwnership": [
+    {
+      "id": "405e5c73137c49fb",
+      "parent": "405e5c73137c49fb"
+    },
+    {
+      "id": "4f065dcc8186cf55",
+      "parent": "4f065dcc8186cf55"
+    }
+  ],
+  "orphanPourFillRecords": 0,
+  "noPourRegionCount": 13,
+  "revisionLabels": [
+    "USB GAMEPAD R3",
+    "USB GAMEPAD R3"
+  ],
+  "shutdownRequested": false
+}

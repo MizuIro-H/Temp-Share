@@ -1,0 +1,20 @@
+{
+  "removedRecords": [
+    "90cbc72e898d8c5c",
+    "cd9a6af1268275cf",
+    "6300a2468df92f70",
+    "f35a25aa55e15c9e",
+    "2e4da42c4356277b",
+    "9ab68f7321d0d60f",
+    "50ecb17c38aec42a",
+    "e68e588e0f5c9161",
+    "dbbec7a40faba44e",
+    "d2f9116754f48a40",
+    "0b5e3c733b71d62c"
+  ],
+  "reason": "Remove power U-turn and redundant segments completely covered by same-net pads",
+  "modifiedRecords": [
+    "ccdd25084379e387",
+    "20ae7b703ad64e9d"
+  ]
+}

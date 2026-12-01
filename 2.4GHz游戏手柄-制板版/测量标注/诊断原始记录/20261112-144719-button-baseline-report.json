@@ -1,0 +1,115 @@
+{
+  "stamp": "20261112-144719",
+  "test": "remaining_button_readonly_baseline",
+  "symbols": {
+    "ms_ticks": 536871180,
+    "btn_cnt": 536871375,
+    "btn_state": 536871388,
+    "adc_raw": 536871456
+  },
+  "net_map": {
+    "KEY1": {
+      "MCU_pin": "38",
+      "signal": "PA15",
+      "endpoints": [
+        {
+          "part": "U1",
+          "pin": "38",
+          "name": "PA15"
+        },
+        {
+          "part": "SW1",
+          "pin": "d",
+          "name": "d"
+        },
+        {
+          "part": "SW1",
+          "pin": "c",
+          "name": "c"
+        }
+      ]
+    },
+    "LEFT5": {
+      "MCU_pin": "42",
+      "signal": "PB6",
+      "endpoints": [
+        {
+          "part": "U1",
+          "pin": "42",
+          "name": "PB6"
+        },
+        {
+          "part": "SW29",
+          "pin": "1",
+          "name": "1"
+        },
+        {
+          "part": "SW29",
+          "pin": "2",
+          "name": "2"
+        }
+      ]
+    }
+  },
+  "AFIO_MAPR_raw": 33554432,
+  "GPIOA": {
+    "CRH": 2290369714,
+    "IDR": 55008,
+    "ODR": 41184
+  },
+  "GPIOB": {
+    "CRL": 2290648200,
+    "IDR": 49147,
+    "ODR": 49147
+  },
+  "L3": {
+    "mode": 8,
+    "ODR": 1,
+    "IDR": 1
+  },
+  "RIGHT": {
+    "mode": 8,
+    "ODR": 1,
+    "IDR": 1
+  },
+  "btn_state": 0,
+  "status": "pyocd> Core 0 (Cortex-M3):  Running",
+  "commands": [
+    {
+      "command": "read32 0x40010004 4",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> 40010004:  02000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010804 4",
+      "output": "pyocd> 40010804:  888444b2                               |..D.|\n"
+    },
+    {
+      "command": "read32 0x40010808 4",
+      "output": "pyocd> 40010808:  0000d6e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x4001080c 4",
+      "output": "pyocd> 4001080c:  0000a0e0                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c00 4",
+      "output": "pyocd> 40010c00:  88888488                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c08 4",
+      "output": "pyocd> 40010c08:  0000bffb                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bffb                               |....|\n"
+    },
+    {
+      "command": "read32 0x200001dc 4",
+      "output": "pyocd> 200001dc:  00000000                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    }
+  ]
+}

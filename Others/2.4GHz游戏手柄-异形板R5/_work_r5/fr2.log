@@ -1,0 +1,217 @@
+2026-11-06 16:40:09.435 INFO   Freerouting v2.1.0 (build-date: 2025-04-12)
+2026-11-06 16:40:09.553 WARN   No default constructor found for field: currentLocale
+2026-11-06 16:40:09.554 INFO   Settings were loaded from freerouting.json
+java.util.concurrent.CompletionException: java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonElement.getAsString()" because the return value of "com.google.gson.JsonObject.get(String)" is null
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:722)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:614)
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:844)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(CompletableFuture.java:483)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.google.gson.JsonElement.getAsString()" because the return value of "com.google.gson.JsonObject.get(String)" is null
+	at app.freerouting.management.VersionChecker.processResponse(VersionChecker.java:47)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718)
+	... 9 more
+2026-11-06 16:40:11.665 INFO   [662703\30A589] Job '662703\30A589' started at 2026-11-06T08:40:11.665537400Z
+2026-11-06 16:40:46.113 INFO   [662703\30A589] Auto-router pass #1 on board '4a1673812b7e9606c7e4e13b71e8e94d' was completed in 33.85 seconds with the score of 110.25 (121 unrouted), using 564.22 CPU seconds and 10413 MB memory.
+2026-11-06 16:40:59.370 INFO   [662703\30A589] Auto-router pass #2 on board 'eb547d3136cc502a22a3c1eb52ffcb6d' was completed in 13.13 seconds with the score of 125.31 (115 unrouted), using 1071.25 CPU seconds and 14998 MB memory.
+2026-11-06 16:41:11.776 INFO   [662703\30A589] Auto-router pass #3 on board 'cc5feab0c66f7139fb83034653c74763' was completed in 12.28 seconds with the score of 125.64 (114 unrouted), using 1685.22 CPU seconds and 19257 MB memory.
+2026-11-06 16:41:35.217 INFO   [662703\30A589] Auto-router pass #4 on board 'ed6047592419bf6fa615ad62f4e0cb88' was completed in 23.34 seconds with the score of 154.09 (110 unrouted), using 3249.69 CPU seconds and 28019 MB memory.
+2026-11-06 16:41:47.841 INFO   [662703\30A589] Auto-router pass #5 on board '4c3b4d18f1fd0c4925183d997e8aa25c' was completed in 12.50 seconds with the score of 154.26 (110 unrouted), using 4357.22 CPU seconds and 32659 MB memory.
+2026-11-06 16:41:59.940 INFO   [662703\30A589] Auto-router pass #6 on board 'bb127b1b4046fe2fffadd0f7d3a849bd' was completed in 12.00 seconds with the score of 154.26 (110 unrouted), using 5521.98 CPU seconds and 37113 MB memory.
+2026-11-06 16:42:12.271 INFO   [662703\30A589] Auto-router pass #7 on board '0ef859522f6e0ea051f792a2e200eb21' was completed in 12.22 seconds with the score of 154.26 (110 unrouted), using 6824.06 CPU seconds and 41499 MB memory.
+2026-11-06 16:42:29.347 INFO   [662703\30A589] Restoring an earlier board that has the score of 425.85 (179 unrouted).
+2026-11-06 16:42:29.348 INFO   [662703\30A589] Auto-router pass #8 on board '8be9c2dabda5ded48c7d82cadd80004c' was completed in 16.98 seconds with the score of 154.26 (110 unrouted), using 8905.53 CPU seconds and 47978 MB memory.
+2026-11-06 16:42:52.964 INFO   [662703\30A589] Auto-router pass #9 on board '4a1673812b7e9606c7e4e13b71e8e94d' was completed in 23.58 seconds with the score of 169.54 (91 unrouted), using 12303.28 CPU seconds and 59068 MB memory.
+2026-11-06 16:43:02.380 INFO   [662703\30A589] Auto-router pass #10 on board '1743363cdd77424529720a52561fe2f0' was completed in 9.32 seconds with the score of 182.61 (83 unrouted), using 13719.05 CPU seconds and 63172 MB memory.
+2026-11-06 16:43:10.790 INFO   [662703\30A589] Auto-router pass #11 on board 'b9ead5e82fea8a33726e485f04e4658a' was completed in 8.31 seconds with the score of 185.76 (82 unrouted), using 15042.44 CPU seconds and 66829 MB memory.
+2026-11-06 16:43:42.173 INFO   [662703\30A589] Restoring an earlier board that has the score of 425.85 (179 unrouted).
+2026-11-06 16:43:42.174 INFO   [662703\30A589] Auto-router pass #12 on board 'd38d6b8207f072d8d43daa5759f78b53' was completed in 31.29 seconds with the score of 171.85 (73 unrouted), using 20753.61 CPU seconds and 80672 MB memory.
+2026-11-06 16:44:00.717 INFO   [662703\30A589] Auto-router pass #13 on board '4a1673812b7e9606c7e4e13b71e8e94d' was completed in 18.50 seconds with the score of 110.16 (118 unrouted), using 24714.16 CPU seconds and 90252 MB memory.
+2026-11-06 16:44:10.966 INFO   [662703\30A589] Auto-router pass #14 on board '66fc966d8f0369980b2966637eaa06d8' was completed in 10.16 seconds with the score of 132.30 (110 unrouted), using 26937.88 CPU seconds and 95171 MB memory.
+2026-11-06 16:44:20.440 INFO   [662703\30A589] Auto-router pass #15 on board 'd7dde6dcb785e6b3ddfce3187eb69c2f' was completed in 9.38 seconds with the score of 132.30 (110 unrouted), using 29022.16 CPU seconds and 99481 MB memory.
+2026-11-06 16:44:40.580 INFO   [662703\30A589] Restoring an earlier board that has the score of 425.85 (179 unrouted).
+2026-11-06 16:44:40.583 INFO   [662703\30A589] Auto-router pass #16 on board 'c9277d06f9113b282fab725f379354e4' was completed in 20.06 seconds with the score of 142.35 (107 unrouted), using 33932.88 CPU seconds and 108674 MB memory.
+2026-11-06 16:44:58.983 INFO   [662703\30A589] Auto-router pass #17 on board '4a1673812b7e9606c7e4e13b71e8e94d' was completed in 18.36 seconds with the score of 132.44 (110 unrouted), using 38955.08 CPU seconds and 118719 MB memory.
+2026-11-06 16:45:08.645 INFO   [662703\30A589] Auto-router pass #18 on board '395df74f95f1709941bebd003a9e221b' was completed in 9.57 seconds with the score of 145.82 (104 unrouted), using 41456.34 CPU seconds and 123242 MB memory.
+2026-11-06 16:45:18.172 INFO   [662703\30A589] Auto-router pass #19 on board 'f2ddc7e1636dd7acb6e2790e98682cbc' was completed in 9.44 seconds with the score of 149.32 (103 unrouted), using 44326.86 CPU seconds and 127950 MB memory.
+2026-11-06 16:45:42.585 INFO   [662703\30A589] Restoring an earlier board that has the score of 425.85 (179 unrouted).
+2026-11-06 16:45:42.586 INFO   [662703\30A589] Auto-router pass #20 on board 'd677abe1a91aec4ba4077b4b366b6aac' was completed in 24.32 seconds with the score of 179.10 (93 unrouted), using 51608.14 CPU seconds and 140151 MB memory.
+2026-11-06 16:46:00.817 INFO   [662703\30A589] Auto-router pass #21 on board '4a1673812b7e9606c7e4e13b71e8e94d' was completed in 18.19 seconds with the score of 120.94 (112 unrouted), using 57436.09 CPU seconds and 149598 MB memory.
+2026-11-06 16:46:10.703 INFO   [662703\30A589] Auto-router pass #22 on board 'eafd093785660ae79f9f4079fb1211fc' was completed in 9.79 seconds with the score of 145.65 (104 unrouted), using 60811.00 CPU seconds and 154478 MB memory.
+2026-11-06 16:46:19.904 INFO   [662703\30A589] Auto-router pass #23 on board 'd785cadf41b7153ba72bcccb4b24e2dc' was completed in 9.12 seconds with the score of 145.65 (104 unrouted), using 63932.27 CPU seconds and 158768 MB memory.
+2026-11-06 16:46:53.390 INFO   [662703\30A589] Restoring an earlier board that has the score of 185.76 (82 unrouted).
+2026-11-06 16:46:53.391 INFO   [662703\30A589] Auto-router pass #24 on board '911b52424a48c13bce8d3a08f8fc4278' was completed in 33.40 seconds with the score of 202.67 (82 unrouted), using 76045.98 CPU seconds and 174796 MB memory.
+2026-11-06 16:47:02.976 INFO   [662703\30A589] Auto-router pass #25 on board 'd38d6b8207f072d8d43daa5759f78b53' was completed in 9.56 seconds with the score of 180.39 (76 unrouted), using 79533.31 CPU seconds and 179037 MB memory.
+2026-11-06 16:47:10.689 INFO   [662703\30A589] Auto-router pass #26 on board 'c6829195069e14e9aa3785c2f89571c9' was completed in 7.63 seconds with the score of 181.57 (76 unrouted), using 82698.86 CPU seconds and 182684 MB memory.
+2026-11-06 16:47:18.314 INFO   [662703\30A589] Auto-router pass #27 on board '05e37c5bc2312c04f63d5a4e519a2eec' was completed in 7.53 seconds with the score of 181.57 (76 unrouted), using 85926.06 CPU seconds and 186394 MB memory.
+2026-11-06 16:47:40.222 INFO   [662703\30A589] Restoring an earlier board that has the score of 185.76 (82 unrouted).
+2026-11-06 16:47:40.224 INFO   [662703\30A589] Auto-router pass #28 on board '05e37c5bc2312c04f63d5a4e519a2eec' was completed in 21.86 seconds with the score of 206.57 (61 unrouted), using 94690.30 CPU seconds and 196184 MB memory.
+2026-11-06 16:47:49.886 INFO   [662703\30A589] Auto-router pass #29 on board 'd38d6b8207f072d8d43daa5759f78b53' was completed in 9.61 seconds with the score of 168.18 (77 unrouted), using 99013.17 CPU seconds and 200827 MB memory.
+2026-11-06 16:47:57.254 INFO   [662703\30A589] Auto-router pass #30 on board '6b3b6dc4c22290df16f5505bf3e9dac6' was completed in 7.28 seconds with the score of 168.18 (77 unrouted), using 102095.97 CPU seconds and 204212 MB memory.
+2026-11-06 16:48:04.537 INFO   [662703\30A589] Auto-router pass #31 on board '6b3b6dc4c22290df16f5505bf3e9dac6' was completed in 7.25 seconds with the score of 168.18 (77 unrouted), using 105226.64 CPU seconds and 207583 MB memory.
+2026-11-06 16:48:21.738 INFO   [662703\30A589] Restoring an earlier board that has the score of 185.76 (82 unrouted).
+2026-11-06 16:48:21.738 INFO   [662703\30A589] Auto-router pass #32 on board '6b3b6dc4c22290df16f5505bf3e9dac6' was completed in 17.16 seconds with the score of 167.01 (77 unrouted), using 113026.20 CPU seconds and 216111 MB memory.
+2026-11-06 16:48:30.143 INFO   [662703\30A589] Auto-router pass #33 on board 'd38d6b8207f072d8d43daa5759f78b53' was completed in 8.37 seconds with the score of 181.22 (81 unrouted), using 117269.36 CPU seconds and 220588 MB memory.
+2026-11-06 16:48:37.604 INFO   [662703\30A589] Auto-router pass #34 on board '317e26ea14d19d8303e54b5037506e90' was completed in 7.38 seconds with the score of 181.22 (81 unrouted), using 120623.73 CPU seconds and 224049 MB memory.
+2026-11-06 16:48:45.255 INFO   [662703\30A589] Auto-router pass #35 on board '317e26ea14d19d8303e54b5037506e90' was completed in 7.62 seconds with the score of 181.22 (81 unrouted), using 124514.70 CPU seconds and 227928 MB memory.
+2026-11-06 16:49:04.570 INFO   [662703\30A589] Restoring an earlier board that has the score of 185.76 (82 unrouted).
+2026-11-06 16:49:04.570 INFO   [662703\30A589] Auto-router pass #36 on board '317e26ea14d19d8303e54b5037506e90' was completed in 19.28 seconds with the score of 183.07 (79 unrouted), using 133999.41 CPU seconds and 237544 MB memory.
+2026-11-06 16:49:13.084 INFO   [662703\30A589] Auto-router pass #37 on board 'd38d6b8207f072d8d43daa5759f78b53' was completed in 8.48 seconds with the score of 179.88 (82 unrouted), using 138097.31 CPU seconds and 241458 MB memory.
+2026-11-06 16:49:20.656 INFO   [662703\30A589] Auto-router pass #38 on board 'f9edda6ee14263742d02d496267f96e2' was completed in 7.48 seconds with the score of 179.88 (82 unrouted), using 142257.47 CPU seconds and 245406 MB memory.
+2026-11-06 16:49:28.633 INFO   [662703\30A589] Auto-router pass #39 on board 'f9edda6ee14263742d02d496267f96e2' was completed in 7.94 seconds with the score of 179.88 (82 unrouted), using 146478.28 CPU seconds and 249151 MB memory.
+2026-11-06 16:49:44.630 INFO   [662703\30A589] Restoring an earlier board that has the score of 182.61 (83 unrouted).
+2026-11-06 16:49:44.630 INFO   [662703\30A589] Auto-router pass #40 on board 'f9edda6ee14263742d02d496267f96e2' was completed in 15.96 seconds with the score of 184.96 (79 unrouted), using 155104.72 CPU seconds and 257279 MB memory.
+2026-11-06 16:49:57.516 INFO   [662703\30A589] Auto-router pass #41 on board 'b9ead5e82fea8a33726e485f04e4658a' was completed in 12.85 seconds with the score of 218.40 (56 unrouted), using 161737.16 CPU seconds and 263751 MB memory.
+2026-11-06 16:50:07.061 INFO   [662703\30A589] Auto-router pass #42 on board 'fcbc1a578cab56b9fb18df89330596e3' was completed in 9.41 seconds with the score of 223.42 (55 unrouted), using 167370.50 CPU seconds and 270042 MB memory.
+2026-11-06 16:50:18.322 INFO   [662703\30A589] Auto-router pass #43 on board '462d2a93f1952e91b9e870feb970e703' was completed in 11.18 seconds with the score of 219.06 (55 unrouted), using 173678.05 CPU seconds and 277494 MB memory.
+2026-11-06 16:50:34.606 INFO   [662703\30A589] Restoring an earlier board that has the score of 223.42 (55 unrouted).
+2026-11-06 16:50:34.607 INFO   [662703\30A589] Auto-router pass #44 on board '9050cc970ae8852ac3f6677d918442f1' was completed in 16.20 seconds with the score of 220.89 (54 unrouted), using 183058.17 CPU seconds and 284971 MB memory.
+2026-11-06 16:50:42.479 INFO   [662703\30A589] Auto-router pass #45 on board '462d2a93f1952e91b9e870feb970e703' was completed in 7.83 seconds with the score of 239.22 (46 unrouted), using 187841.14 CPU seconds and 288856 MB memory.
+2026-11-06 16:50:47.823 INFO   [662703\30A589] Auto-router pass #46 on board '3bc12c377248180ded4029b8944a05c4' was completed in 5.25 seconds with the score of 236.14 (46 unrouted), using 190861.91 CPU seconds and 291085 MB memory.
+2026-11-06 16:50:53.024 INFO   [662703\30A589] Auto-router pass #47 on board '823b2b618c30c5793ebe527b01888bec' was completed in 5.08 seconds with the score of 236.14 (46 unrouted), using 193907.09 CPU seconds and 293339 MB memory.
+2026-11-06 16:51:12.101 INFO   [662703\30A589] Restoring an earlier board that has the score of 239.22 (46 unrouted).
+2026-11-06 16:51:12.103 INFO   [662703\30A589] Auto-router pass #48 on board '823b2b618c30c5793ebe527b01888bec' was completed in 19.05 seconds with the score of 234.19 (38 unrouted), using 205698.17 CPU seconds and 302567 MB memory.
+2026-11-06 16:51:17.973 INFO   [662703\30A589] Auto-router pass #49 on board '3bc12c377248180ded4029b8944a05c4' was completed in 5.84 seconds with the score of 236.14 (46 unrouted), using 209494.38 CPU seconds and 305508 MB memory.
+2026-11-06 16:51:22.829 INFO   [662703\30A589] Auto-router pass #50 on board '823b2b618c30c5793ebe527b01888bec' was completed in 4.82 seconds with the score of 236.14 (46 unrouted), using 212684.34 CPU seconds and 307961 MB memory.
+2026-11-06 16:51:27.779 INFO   [662703\30A589] Auto-router pass #51 on board '823b2b618c30c5793ebe527b01888bec' was completed in 4.92 seconds with the score of 236.14 (46 unrouted), using 215898.08 CPU seconds and 310368 MB memory.
+2026-11-06 16:51:40.085 INFO   [662703\30A589] Restoring an earlier board that has the score of 239.22 (46 unrouted).
+2026-11-06 16:51:40.085 INFO   [662703\30A589] Auto-router pass #52 on board '823b2b618c30c5793ebe527b01888bec' was completed in 12.27 seconds with the score of 233.68 (45 unrouted), using 223708.19 CPU seconds and 316676 MB memory.
+2026-11-06 16:51:46.207 INFO   [662703\30A589] Auto-router pass #53 on board '3bc12c377248180ded4029b8944a05c4' was completed in 6.09 seconds with the score of 235.29 (44 unrouted), using 227665.77 CPU seconds and 319633 MB memory.
+2026-11-06 16:51:50.932 INFO   [662703\30A589] Auto-router pass #54 on board 'c2e06ee42e38ad7a8a2a2197c4b18eec' was completed in 4.64 seconds with the score of 235.29 (44 unrouted), using 230990.19 CPU seconds and 322083 MB memory.
+2026-11-06 16:51:55.497 INFO   [662703\30A589] Auto-router pass #55 on board 'c2e06ee42e38ad7a8a2a2197c4b18eec' was completed in 4.53 seconds with the score of 235.29 (44 unrouted), using 233666.94 CPU seconds and 324070 MB memory.
+2026-11-06 16:52:09.418 INFO   [662703\30A589] Restoring an earlier board that has the score of 239.22 (46 unrouted).
+2026-11-06 16:52:09.419 INFO   [662703\30A589] Auto-router pass #56 on board 'c2e06ee42e38ad7a8a2a2197c4b18eec' was completed in 13.89 seconds with the score of 236.47 (43 unrouted), using 243157.17 CPU seconds and 330935 MB memory.
+2026-11-06 16:52:10.322 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:10.323 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:10.323 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:11.289 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:11.290 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:11.290 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:11.670 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:11.671 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:11.671 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:12.395 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:12.396 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:12.396 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: Cannot invoke "app.freerouting.geometry.planar.TileShape.nearest_point_approx(app.freerouting.geometry.planar.FloatPoint)" because "target_shape" is null
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_target_doors(MazeSearchAlgo.java:534) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.expand_to_room_doors(MazeSearchAlgo.java:398) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.occupy_next_element(MazeSearchAlgo.java:286) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.MazeSearchAlgo.find_connection(MazeSearchAlgo.java:206) ~[freerouting.jar:unspecified]
+	at app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:155) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:610) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:332) [freerouting.jar:unspecified]
+	at app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:447) [freerouting.jar:unspecified]
+	at app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:131) [freerouting.jar:unspecified]
+	at app.freerouting.core.StoppableThread.run(StoppableThread.java:26) [freerouting.jar:unspecified]
+2026-11-06 16:52:15.134 INFO   [662703\30A589] Auto-router pass #57 on board '3bc12c377248180ded4029b8944a05c4' was completed in 5.68 seconds with the score of 230.85 (43 unrouted), using 247282.48 CPU seconds and 334023 MB memory.
+2026-11-06 16:52:19.529 INFO   [662703\30A589] Auto-router pass #58 on board '965584eecdccde7a44b8fe67a893af10' was completed in 4.31 seconds with the score of 230.85 (43 unrouted), using 250052.50 CPU seconds and 336549 MB memory.
+2026-11-06 16:52:20.614 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:20.615 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-11-06 16:52:20.615 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-11-06 16:52:21.176 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:21.177 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-11-06 16:52:21.177 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-11-06 16:52:24.318 WARN   PolylineTrace.get_trace_connection_shape p_index out of range
+2026-11-06 16:52:24.319 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-11-06 16:52:24.319 ERROR  AutorouteEngine.autoroute_connection: Exception in maze_search_algo.find_connection
+java.lang.NullPointerException: null
+2026-11-06 16:52:24.419 INFO   [662703\30A589] Auto-router pass #59 on board '339b8f01ffe3d5e4a6f0acdfac59eec6' was completed in 4.80 seconds with the score of 233.70 (43 unrouted), using 253536.81 CPU seconds and 339292 MB memory.
+2026-11-06 16:52:35.734 INFO   [662703\30A589] Restoring an earlier board that has the score of 239.22 (46 unrouted).
+2026-11-06 16:52:35.735 INFO   [662703\30A589] Auto-router pass #60 on board '3bde6d7ce1dd3a79deee8a4981a1ce2f' was completed in 11.23 seconds with the score of 237.44 (43 unrouted), using 261286.80 CPU seconds and 344908 MB memory.
+2026-11-06 16:52:41.556 INFO   [662703\30A589] Auto-router pass #61 on board '3bc12c377248180ded4029b8944a05c4' was completed in 5.79 seconds with the score of 236.14 (46 unrouted), using 265563.56 CPU seconds and 347933 MB memory.
+2026-11-06 16:52:46.301 INFO   [662703\30A589] Auto-router pass #62 on board '823b2b618c30c5793ebe527b01888bec' was completed in 4.71 seconds with the score of 236.14 (46 unrouted), using 269154.25 CPU seconds and 350449 MB memory.
+2026-11-06 16:52:50.962 INFO   [662703\30A589] Auto-router pass #63 on board '823b2b618c30c5793ebe527b01888bec' was completed in 4.63 seconds with the score of 236.14 (46 unrouted), using 272044.44 CPU seconds and 352499 MB memory.
+2026-11-06 16:53:05.971 INFO   [662703\30A589] Restoring an earlier board that has the score of 236.14 (46 unrouted).
+2026-11-06 16:53:05.972 INFO   [662703\30A589] Auto-router pass #64 on board '823b2b618c30c5793ebe527b01888bec' was completed in 14.98 seconds with the score of 240.39 (45 unrouted), using 283020.25 CPU seconds and 360245 MB memory.
+2026-11-06 16:53:11.850 INFO   [662703\30A589] Auto-router pass #65 on board '823b2b618c30c5793ebe527b01888bec' was completed in 5.83 seconds with the score of 236.14 (46 unrouted), using 287471.12 CPU seconds and 363186 MB memory.
+2026-11-06 16:53:16.738 INFO   [662703\30A589] Auto-router pass #66 on board '823b2b618c30c5793ebe527b01888bec' was completed in 4.86 seconds with the score of 236.14 (46 unrouted), using 291206.91 CPU seconds and 365646 MB memory.

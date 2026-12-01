@@ -1,0 +1,59 @@
+R4 U18 steady-state electrical and thermal sweep
+* Run: ngspice_con -b r4-charger.cir
+* U18: TOPPOWER TP4056-42-ESOP8, LCSC C16581, datasheet Rev 2.4.
+* Assumptions: 30 C still air, CE on, TEMP in range, VUSB = 5 V.
+* The 0.10 ohm USB cable/contact resistance and 100 mA non-charger
+* current are estimates. U21 is modeled by its typical 52 mOhm Ron.
+* Sweep the effective junction-to-ambient resistance because R4 has
+* no measured natural-convection thermal resistance. The datasheet's
+* 125 K/W is an example. One volt at tj represents one degree C.
+* The sweep forces pass current to find the 145 C thermal boundary.
+* It does not model CC/CV transitions, USB overload response, or heating
+* of the cell and PCB by neighboring components.
+
+.temp 30
+Vusb usb 0 DC 5
+Rcable usb vbus 0.10
+Ru21 vbus vcc 0.052
+Isystem vcc 0 DC 0.10
+Vcommand requested 0 DC 0
+Bpass vcc bat I = V(requested)
+Vcell bat 0 DC 3.55
+
+Vambient ambient 0 DC 30
+Rtheta tj ambient 125
+Bheat 0 tj I = V(vcc,bat)*I(Vcell)
+
+.control
+set noaskquit
+set numdgt=6
+echo Columns for R4_RESULT: Vbat Rtheta Tj_at_900mA P_U18_at_900mA thermal_limit_mA I_12k_mA I_4k_mA I_2k_mA I_1p2k_mA I_1p2k_with_500mA_budget_mA
+foreach battery 3.10 3.55 4.00
+  alter Vcell $battery
+  foreach thermal 60 90 125 160
+    alter Rtheta $thermal
+    dc Vcommand 0 1 0.001
+    let junction_peak = vecmax(v(tj))
+    let thermal_cap = 1
+    if junction_peak >= 145
+      meas dc reaches_tlim find v(requested) when v(tj)=145 rise=1
+      let thermal_cap = reaches_tlim
+    end
+    let heat_w = v(vcc,bat)*i(Vcell)
+    meas dc tj_900 find v(tj) at=0.9
+    meas dc heat_900 find heat_w at=0.9
+    let ceiling_ma = 1000 * thermal_cap
+    * min(a,b) = (a+b-abs(a-b))/2. Nominal setpoints from Rev 2.4.
+    let r12k = (91.6667 + ceiling_ma - abs(91.6667 - ceiling_ma))/2
+    let r4k = (300 + ceiling_ma - abs(300 - ceiling_ma))/2
+    let r2k = (580 + ceiling_ma - abs(580 - ceiling_ma))/2
+    let r1p2k = (900 + ceiling_ma - abs(900 - ceiling_ma))/2
+    * This is a USB current budget, not a controller implemented on R4.
+    let budget_500 = (400 + r1p2k - abs(400 - r1p2k))/2
+    echo R4_RESULT $battery $thermal $&tj_900 $&heat_900 $&ceiling_ma $&r12k $&r4k $&r2k $&r1p2k $&budget_500
+  end
+end
+echo A thermal_limit_mA of 1000 means the sweep reached 1 A below 145 C.
+quit
+.endc
+.end

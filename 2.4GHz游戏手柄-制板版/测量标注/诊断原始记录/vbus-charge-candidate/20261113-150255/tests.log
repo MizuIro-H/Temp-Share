@@ -1,0 +1,17 @@
+test_reset_without_host_traffic_does_not_lock_out_power_only_source (test_charge_permission.ChargePermissionTests.test_reset_without_host_traffic_does_not_lock_out_power_only_source) ... ok
+test_stable_vbus_is_the_gate_including_usb_suspend_and_tick_wrap (test_charge_permission.ChargePermissionTests.test_stable_vbus_is_the_gate_including_usb_suspend_and_tick_wrap) ... ok
+test_actual_c_report_rotation_and_integration (test_stick_orientation.StickOrientationTests.test_actual_c_report_rotation_and_integration) ... ok
+test_build_command_uses_existing_makefile_and_arm_toolchain (test_vscode_workflow.WorkflowTests.test_build_command_uses_existing_makefile_and_arm_toolchain) ... ok
+test_flash_plan_uses_exact_device_pack_and_safe_options (test_vscode_workflow.WorkflowTests.test_flash_plan_uses_exact_device_pack_and_safe_options) ... ok
+test_probe_plan_only_enumerates_usb (test_vscode_workflow.WorkflowTests.test_probe_plan_only_enumerates_usb) ... ok
+test_real_build_tasks_work_with_native_windows_path (test_vscode_workflow.WorkflowTests.test_real_build_tasks_work_with_native_windows_path) ... ok
+test_vscode_tasks_build_before_manual_flash (test_vscode_workflow.WorkflowTests.test_vscode_tasks_build_before_manual_flash) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.540s
+
+OK
+PASS actual charge-permission C expression
+PASS 160 C checks: VBUS loss, startup delay, USB states, tick wrap
+PASS actual charge-permission C expression
+PASS 32830 C checks: both sticks, four directions, neutral, bounds, report integrity

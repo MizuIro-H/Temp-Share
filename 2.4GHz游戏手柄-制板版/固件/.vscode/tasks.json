@@ -1,0 +1,73 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}"
+  },
+  "presentation": {
+    "reveal": "always",
+    "panel": "shared",
+    "clear": true
+  },
+  "tasks": [
+    {
+      "label": "R4: 检查下载器（不烧录）",
+      "type": "process",
+      "command": "${env:ProgramFiles}/PowerShell/7/pwsh.exe",
+      "args": [
+        "-NoProfile", "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/tools/r4.ps1", "-Action", "probes"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "R4: 编译手柄",
+      "type": "process",
+      "command": "${env:ProgramFiles}/PowerShell/7/pwsh.exe",
+      "args": [
+        "-NoProfile", "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/tools/r4.ps1",
+        "-Action", "build", "-Board", "gamepad"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "R4: 烧录手柄（会写入芯片）",
+      "type": "process",
+      "command": "${env:ProgramFiles}/PowerShell/7/pwsh.exe",
+      "args": [
+        "-NoProfile", "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/tools/r4.ps1",
+        "-Action", "flash", "-Board", "gamepad"
+      ],
+      "dependsOn": "R4: 编译手柄",
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    },
+    {
+      "label": "R4: 编译接收器",
+      "type": "process",
+      "command": "${env:ProgramFiles}/PowerShell/7/pwsh.exe",
+      "args": [
+        "-NoProfile", "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/tools/r4.ps1",
+        "-Action", "build", "-Board", "receiver"
+      ],
+      "group": "build",
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "R4: 烧录接收器（会写入芯片）",
+      "type": "process",
+      "command": "${env:ProgramFiles}/PowerShell/7/pwsh.exe",
+      "args": [
+        "-NoProfile", "-ExecutionPolicy", "Bypass",
+        "-File", "${workspaceFolder}/tools/r4.ps1",
+        "-Action", "flash", "-Board", "receiver"
+      ],
+      "dependsOn": "R4: 编译接收器",
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    }
+  ]
+}

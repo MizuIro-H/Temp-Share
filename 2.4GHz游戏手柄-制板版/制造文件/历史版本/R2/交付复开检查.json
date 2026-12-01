@@ -1,0 +1,27 @@
+{
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1793673026962
+  },
+  "ratlines": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "revisionLabels": [
+    {
+      "text": "USB GAMEPAD R2",
+      "layer": 3,
+      "mirror": false
+    },
+    {
+      "text": "USB GAMEPAD R2",
+      "layer": 4,
+      "mirror": false
+    }
+  ],
+  "components": 84
+}

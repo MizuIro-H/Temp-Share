@@ -1,0 +1,450 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)
+                              build/oled.o (__ctzdi2)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 build/startup.o
+ .data          0x00000000        0x0 build/startup.o
+ .bss           0x00000000        0x0 build/startup.o
+ .text.memcpy   0x00000000       0x16 build/startup.o
+ .comment       0x00000000       0x47 build/startup.o
+ .text          0x00000000        0x0 build/sys.o
+ .data          0x00000000        0x0 build/sys.o
+ .bss           0x00000000        0x0 build/sys.o
+ .text.sys_delay_ms
+                0x00000000       0x14 build/sys.o
+ .comment       0x00000000       0x47 build/sys.o
+ .text          0x00000000        0x0 build/usb_hid.o
+ .data          0x00000000        0x0 build/usb_hid.o
+ .bss           0x00000000        0x0 build/usb_hid.o
+ .comment       0x00000000       0x47 build/usb_hid.o
+ .text          0x00000000        0x0 build/nrf24.o
+ .data          0x00000000        0x0 build/nrf24.o
+ .bss           0x00000000        0x0 build/nrf24.o
+ .text.nrf24_rx_read
+                0x00000000       0x58 build/nrf24.o
+ .text.nrf24_power_down
+                0x00000000       0x24 build/nrf24.o
+ .text.nrf24_reinit_count
+                0x00000000        0xc build/nrf24.o
+ .comment       0x00000000       0x47 build/nrf24.o
+ .text          0x00000000        0x0 build/main.o
+ .data          0x00000000        0x0 build/main.o
+ .bss           0x00000000        0x0 build/main.o
+ .comment       0x00000000       0x47 build/main.o
+ .text          0x00000000        0x0 build/oled.o
+ .data          0x00000000        0x0 build/oled.o
+ .bss           0x00000000        0x0 build/oled.o
+ .comment       0x00000000       0x47 build/oled.o
+ .text          0x00000000        0x0 C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)
+ .data          0x00000000        0x0 C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)
+ .bss           0x00000000        0x0 C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00010000         xr
+RAM              0x20000000         0x00005000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/startup.o
+LOAD build/sys.o
+LOAD build/usb_hid.o
+LOAD build/nrf24.o
+LOAD build/main.o
+LOAD build/oled.o
+LOAD C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a
+                0x20005000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.text           0x08000000     0x20e0
+ *(.isr_vector)
+ .isr_vector    0x08000000       0x40 build/startup.o
+ *(.text*)
+ .text.Default_Handler
+                0x08000040        0x2 build/startup.o
+ *fill*         0x08000042        0x2 
+ .text.Reset_Handler
+                0x08000044       0x40 build/startup.o
+                0x08000044                Reset_Handler
+ .text.memset   0x08000084       0x10 build/startup.o
+                0x08000084                memset
+ .text.SysTick_Handler
+                0x08000094       0x10 build/sys.o
+                0x08000094                SysTick_Handler
+ .text.sys_clock_init
+                0x080000a4       0x58 build/sys.o
+                0x080000a4                sys_clock_init
+ .text.sys_tick_init
+                0x080000fc       0x1a build/sys.o
+                0x080000fc                sys_tick_init
+ *fill*         0x08000116        0x2 
+ .text.sys_reset_cause
+                0x08000118       0x58 build/sys.o
+                0x08000118                sys_reset_cause
+ .text.sys_watchdog_init
+                0x08000170       0x4c build/sys.o
+                0x08000170                sys_watchdog_init
+ .text.uart_init
+                0x080001bc       0x54 build/sys.o
+                0x080001bc                uart_init
+ .text.uart_service
+                0x08000210       0x34 build/sys.o
+                0x08000210                uart_service
+ .text.uart_putc
+                0x08000244       0x28 build/sys.o
+                0x08000244                uart_putc
+ .text.uart_puts
+                0x0800026c       0x12 build/sys.o
+                0x0800026c                uart_puts
+ .text.uart_putu
+                0x0800027e       0x2e build/sys.o
+                0x0800027e                uart_putu
+ .text.uart_puth
+                0x080002ac       0x26 build/sys.o
+                0x080002ac                uart_puth
+ .text.pma_write
+                0x080002d2       0x30 build/usb_hid.o
+ .text.ep_set_tx
+                0x08000302       0x28 build/usb_hid.o
+ .text.ep_init  0x0800032a       0x38 build/usb_hid.o
+ *fill*         0x08000362        0x2 
+ .text.make_str
+                0x08000364       0x3c build/usb_hid.o
+ .text.ep0_stall
+                0x080003a0       0x34 build/usb_hid.o
+ .text.ep0_send_chunk
+                0x080003d4       0x50 build/usb_hid.o
+ .text.ep0_status_in
+                0x08000424       0x20 build/usb_hid.o
+ .text.configure_ep1
+                0x08000444       0x48 build/usb_hid.o
+ .text.ep0_send
+                0x0800048c       0x60 build/usb_hid.o
+ .text.usb_set_xinput
+                0x080004ec       0x10 build/usb_hid.o
+                0x080004ec                usb_set_xinput
+ .text.usb_is_xinput
+                0x080004fc        0xc build/usb_hid.o
+                0x080004fc                usb_is_xinput
+ .text.usb_init
+                0x08000508       0x50 build/usb_hid.o
+                0x08000508                usb_init
+ .text.usb_shutdown
+                0x08000558       0x28 build/usb_hid.o
+                0x08000558                usb_shutdown
+ .text.usb_poll
+                0x08000580      0x550 build/usb_hid.o
+                0x08000580                usb_poll
+ .text.usb_configured
+                0x08000ad0        0xc build/usb_hid.o
+                0x08000ad0                usb_configured
+ .text.usb_suspended
+                0x08000adc        0xc build/usb_hid.o
+                0x08000adc                usb_suspended
+ .text.usb_seen_reset
+                0x08000ae8        0xc build/usb_hid.o
+                0x08000ae8                usb_seen_reset
+ .text.usb_send_report
+                0x08000af4      0x108 build/usb_hid.o
+                0x08000af4                usb_send_report
+ .text.spi_delay
+                0x08000bfc       0x16 build/nrf24.o
+ *fill*         0x08000c12        0x2 
+ .text.spi_xfer
+                0x08000c14       0x4c build/nrf24.o
+ .text.cmd      0x08000c60       0x18 build/nrf24.o
+ .text.reg_read
+                0x08000c78       0x1c build/nrf24.o
+ .text.reg_write
+                0x08000c94       0x24 build/nrf24.o
+ .text.buf_write
+                0x08000cb8       0x28 build/nrf24.o
+ .text.wait_us  0x08000ce0       0x1c build/nrf24.o
+ .text.common_init
+                0x08000cfc       0xb8 build/nrf24.o
+ .text.nrf24_probe
+                0x08000db4       0xc4 build/nrf24.o
+                0x08000db4                nrf24_probe
+ .text.nrf24_init_tx
+                0x08000e78       0x2c build/nrf24.o
+                0x08000e78                nrf24_init_tx
+ .text.nrf24_init_rx
+                0x08000ea4       0x30 build/nrf24.o
+                0x08000ea4                nrf24_init_rx
+ .text.nrf24_tx_busy
+                0x08000ed4       0x58 build/nrf24.o
+                0x08000ed4                nrf24_tx_busy
+ .text.nrf24_tx_start
+                0x08000f2c       0x3c build/nrf24.o
+                0x08000f2c                nrf24_tx_start
+ .text.nrf24_tx_last_ok
+                0x08000f68        0xc build/nrf24.o
+                0x08000f68                nrf24_tx_last_ok
+ .text.nrf24_check
+                0x08000f74       0x84 build/nrf24.o
+                0x08000f74                nrf24_check
+ .text.startup.main
+                0x08000ff8      0x944 build/main.o
+                0x08000ff8                main
+ .text.i2c_delay
+                0x0800193c       0x16 build/oled.o
+ *fill*         0x08001952        0x2 
+ .text.i2c_write
+                0x08001954       0x5c build/oled.o
+ .text.send     0x080019b0       0x70 build/oled.o
+ .text.oled_init
+                0x08001a20       0x7c build/oled.o
+                0x08001a20                oled_init
+ .text.oled_line
+                0x08001a9c       0xec build/oled.o
+                0x08001a9c                oled_line
+ .text.oled_service
+                0x08001b88       0x98 build/oled.o
+                0x08001b88                oled_service
+ .text.__ctzdi2
+                0x08001c20       0x20 C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)
+                0x08001c20                __ctzdi2
+ *(.rodata*)
+ .rodata.sys_reset_cause.str1.1
+                0x08001c40      0x1f4 build/sys.o
+                                 0x24 (size before relaxing)
+ .rodata.usb_poll.str1.1
+                0x08001e34        0x0 build/usb_hid.o
+                                 0x17 (size before relaxing)
+ .rodata.hat_bits.0
+                0x08001e34        0x9 build/usb_hid.o
+ .rodata.z.2    0x08001e3d        0x1 build/usb_hid.o
+ .rodata.str0   0x08001e3e        0x4 build/usb_hid.o
+ .rodata.xi_cfg_desc
+                0x08001e42       0x31 build/usb_hid.o
+ .rodata.xi_dev_desc
+                0x08001e73       0x12 build/usb_hid.o
+ .rodata.cfg_desc
+                0x08001e85       0x22 build/usb_hid.o
+ .rodata.hid_report_desc
+                0x08001ea7       0x49 build/usb_hid.o
+ .rodata.dev_desc
+                0x08001ef0       0x12 build/usb_hid.o
+ .rodata.main.str1.1
+                0x08001f02        0x0 build/main.o
+                                0x1c3 (size before relaxing)
+ .rodata.inv.1  0x08001f02        0x4 build/main.o
+ .rodata.ch.2   0x08001f06        0x5 build/main.o
+ *fill*         0x08001f0b        0x1 
+ .rodata.btn.3  0x08001f0c       0x60 build/main.o
+ .rodata.addr.4
+                0x08001f6c        0x5 build/main.o
+ .rodata        0x08001f71       0x2c build/main.o
+ .rodata.seq.0  0x08001f9d       0x19 build/oled.o
+ .rodata.font   0x08001fb6      0x127 build/oled.o
+                0x080020e0                        . = ALIGN (0x4)
+ *fill*         0x080020dd        0x3 
+                0x080020e0                        _sidata = LOADADDR (.data)
+
+.glue_7         0x080020e0        0x0
+ .glue_7        0x080020e0        0x0 linker stubs
+
+.glue_7t        0x080020e0        0x0
+ .glue_7t       0x080020e0        0x0 linker stubs
+
+.vfp11_veneer   0x080020e0        0x0
+ .vfp11_veneer  0x080020e0        0x0 linker stubs
+
+.v4_bx          0x080020e0        0x0
+ .v4_bx         0x080020e0        0x0 linker stubs
+
+.iplt           0x080020e0        0x0
+ .iplt          0x080020e0        0x0 build/startup.o
+
+.rel.dyn        0x080020e0        0x0
+ .rel.iplt      0x080020e0        0x0 build/startup.o
+
+.data           0x20000000        0x4 load address 0x080020e0
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.protocol
+                0x20000000        0x1 build/usb_hid.o
+ .data.xinput   0x20000001        0x1 build/usb_hid.o
+                0x20000004                        . = ALIGN (0x4)
+ *fill*         0x20000002        0x2 
+                0x20000004                        _edata = .
+
+.igot.plt       0x20000004        0x0 load address 0x080020e4
+ .igot.plt      0x20000004        0x0 build/startup.o
+
+.bss            0x20000008      0x430 load address 0x080020e4
+                0x20000008                        _sbss = .
+ *(.bss*)
+ .bss.tx_tail   0x20000008        0x1 build/sys.o
+ .bss.tx_head   0x20000009        0x1 build/sys.o
+ .bss.tx_ring   0x2000000a      0x100 build/sys.o
+ *fill*         0x2000010a        0x2 
+ .bss.ms_ticks  0x2000010c        0x4 build/sys.o
+                0x2000010c                ms_ticks
+ .bss.s.1       0x20000110        0x9 build/usb_hid.o
+ .bss.st.3      0x20000119        0x2 build/usb_hid.o
+ .bss.c.4       0x2000011b        0x1 build/usb_hid.o
+ .bss.last_report
+                0x2000011c        0xa build/usb_hid.o
+ .bss.ep0_buf   0x20000126       0x40 build/usb_hid.o
+ *fill*         0x20000166        0x2 
+ .bss.ep0_out_left
+                0x20000168        0x4 build/usb_hid.o
+ .bss.ep0_zlp   0x2000016c        0x1 build/usb_hid.o
+ *fill*         0x2000016d        0x3 
+ .bss.ep0_left  0x20000170        0x4 build/usb_hid.o
+ .bss.ep0_ptr   0x20000174        0x4 build/usb_hid.o
+ .bss.idle_rate
+                0x20000178        0x1 build/usb_hid.o
+ .bss.seen_reset
+                0x20000179        0x1 build/usb_hid.o
+ .bss.suspended
+                0x2000017a        0x1 build/usb_hid.o
+ .bss.configured
+                0x2000017b        0x1 build/usb_hid.o
+ .bss.dev_addr_pending
+                0x2000017c        0x1 build/usb_hid.o
+ .bss.str_buf   0x2000017d       0x40 build/usb_hid.o
+ *fill*         0x200001bd        0x3 
+ .bss.reinit_cnt
+                0x200001c0        0x4 build/nrf24.o
+ .bss.cfg_addr  0x200001c4        0x5 build/nrf24.o
+ .bss.cfg_ch    0x200001c9        0x1 build/nrf24.o
+ .bss.cfg_mode  0x200001ca        0x1 build/nrf24.o
+ .bss.tx_polls  0x200001cb        0x1 build/nrf24.o
+ .bss.tx_ok     0x200001cc        0x1 build/nrf24.o
+ .bss.tx_inflight
+                0x200001cd        0x1 build/nrf24.o
+ .bss.pl_len    0x200001ce        0x1 build/nrf24.o
+ .bss.btn_cnt   0x200001cf        0xc build/main.o
+ *fill*         0x200001db        0x1 
+ .bss.btn_state
+                0x200001dc        0x2 build/main.o
+ *fill*         0x200001de        0x2 
+ .bss.axes      0x200001e0       0x40 build/main.o
+ .bss.adc_raw   0x20000220        0xa build/main.o
+ *fill*         0x2000022a        0x2 
+ .bss.present   0x2000022c        0x4 build/oled.o
+ .bss.dirty     0x20000230        0x8 build/oled.o
+ .bss.fb        0x20000238      0x200 build/oled.o
+ *(COMMON)
+                0x20000438                        . = ALIGN (0x4)
+                0x20000438                        _ebss = .
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.comment)
+OUTPUT(build/r4_gamepad.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2d
+ .ARM.attributes
+                0x00000000       0x2d build/startup.o
+ .ARM.attributes
+                0x0000002d       0x2d build/sys.o
+ .ARM.attributes
+                0x0000005a       0x2d build/usb_hid.o
+ .ARM.attributes
+                0x00000087       0x2d build/nrf24.o
+ .ARM.attributes
+                0x000000b4       0x2d build/main.o
+ .ARM.attributes
+                0x000000e1       0x2d build/oled.o
+ .ARM.attributes
+                0x0000010e       0x2d C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)
+
+.debug_info     0x00000000     0x58cc
+ .debug_info    0x00000000      0x224 build/startup.o
+ .debug_info    0x00000224      0x460 build/sys.o
+ .debug_info    0x00000684     0x13ef build/usb_hid.o
+ .debug_info    0x00001a73     0x1882 build/nrf24.o
+ .debug_info    0x000032f5     0x165b build/main.o
+ .debug_info    0x00004950      0xf7c build/oled.o
+
+.debug_abbrev   0x00000000     0x10dd
+ .debug_abbrev  0x00000000      0x153 build/startup.o
+ .debug_abbrev  0x00000153      0x204 build/sys.o
+ .debug_abbrev  0x00000357      0x486 build/usb_hid.o
+ .debug_abbrev  0x000007dd      0x2c0 build/nrf24.o
+ .debug_abbrev  0x00000a9d      0x395 build/main.o
+ .debug_abbrev  0x00000e32      0x2ab build/oled.o
+
+.debug_loclists
+                0x00000000     0x3454
+ .debug_loclists
+                0x00000000       0xfe build/startup.o
+ .debug_loclists
+                0x000000fe      0x269 build/sys.o
+ .debug_loclists
+                0x00000367      0xf4e build/usb_hid.o
+ .debug_loclists
+                0x000012b5      0xb91 build/nrf24.o
+ .debug_loclists
+                0x00001e46      0xc95 build/main.o
+ .debug_loclists
+                0x00002adb      0x979 build/oled.o
+
+.debug_aranges  0x00000000      0x268
+ .debug_aranges
+                0x00000000       0x38 build/startup.o
+ .debug_aranges
+                0x00000038       0x78 build/sys.o
+ .debug_aranges
+                0x000000b0       0xa8 build/usb_hid.o
+ .debug_aranges
+                0x00000158       0xa8 build/nrf24.o
+ .debug_aranges
+                0x00000200       0x20 build/main.o
+ .debug_aranges
+                0x00000220       0x48 build/oled.o
+
+.debug_rnglists
+                0x00000000      0x801
+ .debug_rnglists
+                0x00000000       0x25 build/startup.o
+ .debug_rnglists
+                0x00000025       0x73 build/sys.o
+ .debug_rnglists
+                0x00000098      0x259 build/usb_hid.o
+ .debug_rnglists
+                0x000002f1      0x1a2 build/nrf24.o
+ .debug_rnglists
+                0x00000493      0x25b build/main.o
+ .debug_rnglists
+                0x000006ee      0x113 build/oled.o
+
+.debug_line     0x00000000     0x3baa
+ .debug_line    0x00000000      0x1c3 build/startup.o
+ .debug_line    0x000001c3      0x51c build/sys.o
+ .debug_line    0x000006df      0xfd7 build/usb_hid.o
+ .debug_line    0x000016b6      0xbdb build/nrf24.o
+ .debug_line    0x00002291     0x1096 build/main.o
+ .debug_line    0x00003327      0x883 build/oled.o
+
+.debug_str      0x00000000      0xa43
+ .debug_str     0x00000000      0xa43 build/startup.o
+                                0x235 (size before relaxing)
+ .debug_str     0x00000a43        0x0 build/sys.o
+                                0x2b7 (size before relaxing)
+ .debug_str     0x00000a43        0x0 build/usb_hid.o
+                                0x495 (size before relaxing)
+ .debug_str     0x00000a43        0x0 build/nrf24.o
+                                0x412 (size before relaxing)
+ .debug_str     0x00000a43        0x0 build/main.o
+                                0x5b7 (size before relaxing)
+ .debug_str     0x00000a43        0x0 build/oled.o
+                                0x278 (size before relaxing)
+
+.debug_frame    0x00000000      0x644
+ .debug_frame   0x00000000       0x60 build/startup.o
+ .debug_frame   0x00000060       0xfc build/sys.o
+ .debug_frame   0x0000015c      0x1c4 build/usb_hid.o
+ .debug_frame   0x00000320      0x1ec build/nrf24.o
+ .debug_frame   0x0000050c       0x3c build/main.o
+ .debug_frame   0x00000548       0xdc build/oled.o
+ .debug_frame   0x00000624       0x20 C:/Users/mizuiroh/Applications/Arm-GNU-Toolchain/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_ctzdi2.o)

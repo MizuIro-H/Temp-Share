@@ -1,0 +1,198 @@
+{
+  "metadata_file": "E:\\GitHub\\MZIR-s-odd-ideas\\Embedded-YueQian\\Sect-3\\Project3\\2.4GHz游戏手柄-制板版\\测量标注\\诊断原始记录\\20261112-152710-25216-stick-rotation-meta.json",
+  "usb_rows": 37500,
+  "adc_rows": 6001,
+  "usb_errors": 0,
+  "flash_match": true,
+  "axes_before": [
+    {
+      "center": 2279,
+      "span_lo": 2279,
+      "span_hi": 1816,
+      "invert": 0
+    },
+    {
+      "center": 2060,
+      "span_lo": 2060,
+      "span_hi": 2035,
+      "invert": 0
+    },
+    {
+      "center": 2383,
+      "span_lo": 1500,
+      "span_hi": 1500,
+      "invert": 0
+    },
+    {
+      "center": 1880,
+      "span_lo": 1880,
+      "span_hi": 2215,
+      "invert": 0
+    }
+  ],
+  "axes_after": [
+    {
+      "center": 2279,
+      "span_lo": 2279,
+      "span_hi": 1816,
+      "invert": 0
+    },
+    {
+      "center": 2060,
+      "span_lo": 2060,
+      "span_hi": 2035,
+      "invert": 0
+    },
+    {
+      "center": 2383,
+      "span_lo": 2383,
+      "span_hi": 1712,
+      "invert": 0
+    },
+    {
+      "center": 1880,
+      "span_lo": 1880,
+      "span_hi": 2215,
+      "invert": 0
+    }
+  ],
+  "marks": [
+    {
+      "t": 5080.7325551,
+      "label": "rotation_left_then_right_begin"
+    }
+  ],
+  "adc_error": null,
+  "raw_axes": {
+    "LX": {
+      "min": 0,
+      "max": 4095,
+      "range": 4095,
+      "initial_median": 2364,
+      "tail_median": 2364.0,
+      "tail_std": 1.371531990148243,
+      "at_0": 3,
+      "at_4095": 3
+    },
+    "LY": {
+      "min": 0,
+      "max": 4094,
+      "range": 4094,
+      "initial_median": 2099,
+      "tail_median": 2061.0,
+      "tail_std": 6.632427911406199,
+      "at_0": 10,
+      "at_4095": 0
+    },
+    "RX": {
+      "min": 0,
+      "max": 4095,
+      "range": 4095,
+      "initial_median": 1984,
+      "tail_median": 1961.0,
+      "tail_std": 31.113341189914014,
+      "at_0": 4,
+      "at_4095": 5
+    },
+    "RY": {
+      "min": 0,
+      "max": 4095,
+      "range": 4095,
+      "initial_median": 1796,
+      "tail_median": 1850.0,
+      "tail_std": 1.4676171162806735,
+      "at_0": 13,
+      "at_4095": 13
+    },
+    "VBUS": {
+      "min": 3710,
+      "max": 3834,
+      "range": 124,
+      "initial_median": 3767,
+      "tail_median": 3767.0,
+      "tail_std": 5.431859718365341,
+      "at_0": 0,
+      "at_4095": 0
+    }
+  },
+  "xinput_axes": {
+    "LX": {
+      "min": 0,
+      "max": 0,
+      "initial_median": 0,
+      "tail_median": 0.0,
+      "tail_std": 0.0
+    },
+    "LY": {
+      "min": 0,
+      "max": 0,
+      "initial_median": 0,
+      "tail_median": 0.0,
+      "tail_std": 0.0
+    },
+    "RX": {
+      "min": 0,
+      "max": 0,
+      "initial_median": 0,
+      "tail_median": 0.0,
+      "tail_std": 0.0
+    },
+    "RY": {
+      "min": 0,
+      "max": 0,
+      "initial_median": 0,
+      "tail_median": 0.0,
+      "tail_std": 0.0
+    }
+  },
+  "motion": {
+    "left": {
+      "active_samples": 134,
+      "active_seconds_intervals": [
+        [
+          160.3653657499999,
+          167.0153892999997
+        ]
+      ],
+      "raw_xy_winding": {
+        "signed_turns_cartesian": 4.517576291402458,
+        "steps": 132
+      },
+      "xinput_xy_winding": {
+        "signed_turns_cartesian": 0.0,
+        "steps": 0
+      }
+    },
+    "right": {
+      "active_samples": 165,
+      "active_seconds_intervals": [
+        [
+          160.45806604999962,
+          173.80865079999967
+        ]
+      ],
+      "raw_xy_winding": {
+        "signed_turns_cartesian": 2.405404260425504,
+        "steps": 95
+      },
+      "xinput_xy_winding": {
+        "signed_turns_cartesian": 0.0,
+        "steps": 0
+      }
+    }
+  },
+  "PLL_not_ready_rows": 0,
+  "HSE_not_ready_rows": 0,
+  "tick_backwards": 0,
+  "cross_axis_left_rotation_window": {
+    "window_seconds": [160.5, 166.5],
+    "samples": 120,
+    "ranges": {"LX": [0, 4095], "LY": [0, 4094], "RX": [1241, 2896], "RY": [1795, 1843]},
+    "RX_vs_LX_correlation": -0.16807627045273824,
+    "RX_vs_LY_correlation": 0.9492127458641149
+  },
+  "usb_unique_packet_count": 1,
+  "usb_unique_packet_values": [104810],
+  "right_X_chain_verified_netlist": "SW2.2 ($1N10) -> R3.1; R3=1kΩ; R3.2 (ADC2_X) -> U1.13/PA3",
+  "interpretation": "Raw RX follows LY during left-stick movement while RY stays near center. Prioritize high impedance/intermittent connection in the right X input chain; this does not uniquely prove a bad MCU or joystick. XInput stayed neutral with an unchanged packet and is not a validated movement trace."
+}

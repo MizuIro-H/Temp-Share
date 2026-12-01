@@ -1,0 +1,48 @@
+{
+  "stamp": "20261112-100118",
+  "test": "PA2_floating_to_analog_ADC_clock_off",
+  "boot_vector": 536866849,
+  "APB2ENR": 16388,
+  "CRL_before": 1145324612,
+  "CRL_after": 1145323588,
+  "status": "pyocd> Core 0 (Cortex-M3):  Running",
+  "clock": {
+    "CR": 50353539,
+    "CFGR": 1048586
+  },
+  "state_retained": "PA2 analog input, ADC clock remains off; awaiting external voltage measurement",
+  "commands": [
+    {
+      "command": "read32 0x00000004 4",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> 00000004:  1ffff021                               |...!|\n"
+    },
+    {
+      "command": "read32 0x40021018 4",
+      "output": "pyocd> 40021018:  00004004                               |..@.|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444444                               |DDDD|\n"
+    },
+    {
+      "command": "write32 0x40010800 0x44444044",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444044                               |DD@D|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03005583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  0010000a                               |....|\n"
+    }
+  ]
+}

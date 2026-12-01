@@ -1,0 +1,4 @@
+build/
+build-freertos/
+__pycache__/
+!R4固件.code-workspace

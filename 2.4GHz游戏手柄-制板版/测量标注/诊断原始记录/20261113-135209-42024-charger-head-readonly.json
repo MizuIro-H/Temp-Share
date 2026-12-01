@@ -1,0 +1,242 @@
+{
+  "test": "charger_head_nonhalting_readonly",
+  "symbols": {
+    "ms_ticks": {
+      "address": 536871180,
+      "size": 4
+    },
+    "seen_reset": {
+      "address": 536871289,
+      "size": 1
+    },
+    "suspended": {
+      "address": 536871290,
+      "size": 1
+    },
+    "configured": {
+      "address": 536871291,
+      "size": 1
+    },
+    "adc_raw": {
+      "address": 536871456,
+      "size": 10
+    }
+  },
+  "samples": [
+    {
+      "sample": 0,
+      "host_monotonic": 14922.40458455,
+      "flags_word": 65792,
+      "configured": 0,
+      "suspended": 1,
+      "seen_reset": 1,
+      "ms_ticks": 213575,
+      "VBUS_ADC_raw": 3784,
+      "GPIOB_ODR": 48635,
+      "CE_PB9_command": 0,
+      "USB_pullup_PB8_command": 1,
+      "RCC_CR": 50550147,
+      "HSE_ready": true,
+      "PLL_ready": true
+    },
+    {
+      "sample": 1,
+      "host_monotonic": 14922.76624875,
+      "flags_word": 65792,
+      "configured": 0,
+      "suspended": 1,
+      "seen_reset": 1,
+      "ms_ticks": 213937,
+      "VBUS_ADC_raw": 3782,
+      "GPIOB_ODR": 48635,
+      "CE_PB9_command": 0,
+      "USB_pullup_PB8_command": 1,
+      "RCC_CR": 50550147,
+      "HSE_ready": true,
+      "PLL_ready": true
+    },
+    {
+      "sample": 2,
+      "host_monotonic": 14923.12795495,
+      "flags_word": 65792,
+      "configured": 0,
+      "suspended": 1,
+      "seen_reset": 1,
+      "ms_ticks": 214300,
+      "VBUS_ADC_raw": 3782,
+      "GPIOB_ODR": 48635,
+      "CE_PB9_command": 0,
+      "USB_pullup_PB8_command": 1,
+      "RCC_CR": 50550147,
+      "HSE_ready": true,
+      "PLL_ready": true
+    },
+    {
+      "sample": 3,
+      "host_monotonic": 14923.4890379,
+      "flags_word": 65792,
+      "configured": 0,
+      "suspended": 1,
+      "seen_reset": 1,
+      "ms_ticks": 214662,
+      "VBUS_ADC_raw": 3785,
+      "GPIOB_ODR": 48635,
+      "CE_PB9_command": 0,
+      "USB_pullup_PB8_command": 1,
+      "RCC_CR": 50550147,
+      "HSE_ready": true,
+      "PLL_ready": true
+    },
+    {
+      "sample": 4,
+      "host_monotonic": 14923.851389,
+      "flags_word": 65792,
+      "configured": 0,
+      "suspended": 1,
+      "seen_reset": 1,
+      "ms_ticks": 215025,
+      "VBUS_ADC_raw": 3782,
+      "GPIOB_ODR": 48635,
+      "CE_PB9_command": 0,
+      "USB_pullup_PB8_command": 1,
+      "RCC_CR": 50550147,
+      "HSE_ready": true,
+      "PLL_ready": true
+    }
+  ],
+  "requested_target_writes": false,
+  "reset_requested": false,
+  "halt_requested": false,
+  "flash_dump_path": "C:\\Users\\mizuiroh\\AppData\\Local\\hermes\\cache\\scratch\\r4-charger-readonly\\20261113-135209-42024-charger-head-readonly-flash.bin",
+  "note": "DFP debug-attach may enable debug/change DBGMCU_CR; no application GPIO/USB/clock/Flash writes are requested.",
+  "status_before": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n",
+  "flash_vector": [
+    536891392,
+    134217797
+  ],
+  "image_bytes": 8452,
+  "flash_match": true,
+  "status_after": "pyocd> Core 0 (Cortex-M3):  Running\n",
+  "commands": [
+    {
+      "command": "status",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x08000000 4",
+      "output": "pyocd> 08000000:  20005000                               | .P.|\n"
+    },
+    {
+      "command": "read32 0x08000004 4",
+      "output": "pyocd> 08000004:  08000045                               |...E|\n"
+    },
+    {
+      "command": "savemem 0x08000000 8452 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-charger-readonly/20261113-135209-42024-charger-head-readonly-flash.bin",
+      "output": "pyocd> Saved 8452 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-charger-readonly/20261113-135209-42024-charger-head-readonly-flash.bin\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00034247                               |..BG|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000ec8                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bdfb                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  000343b1                               |..C.|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000ec6                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bdfb                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  0003451c                               |..E.|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000ec6                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bdfb                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00034686                               |..F.|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000ec9                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bdfb                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  00010100                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  000347f1                               |..G.|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000ec6                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c0c 4",
+      "output": "pyocd> 40010c0c:  0000bdfb                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    }
+  ]
+}

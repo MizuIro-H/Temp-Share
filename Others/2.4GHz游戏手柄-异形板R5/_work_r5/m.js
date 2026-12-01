@@ -1,0 +1,1 @@
+const o={};for(const k of Object.keys(eda)){ if(!k.startsWith('pcb_'))continue; const ms=Object.getOwnPropertyNames(Object.getPrototypeOf(eda[k])).filter(m=>/pour|copper|rebuild/i.test(m)); if(ms.length)o[k]=ms;} return JSON.stringify(o);

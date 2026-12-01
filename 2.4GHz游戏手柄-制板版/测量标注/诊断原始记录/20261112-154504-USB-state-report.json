@@ -1,0 +1,99 @@
+{
+  "stamp": "20261112-154504",
+  "test": "readonly_USB_state_after_stick_capture",
+  "symbols": {
+    "xinput": {
+      "address": 536870913,
+      "size": 1
+    },
+    "last_report": {
+      "address": 536871196,
+      "size": 10
+    },
+    "seen_reset": {
+      "address": 536871289,
+      "size": 1
+    },
+    "suspended": {
+      "address": 536871290,
+      "size": 1
+    },
+    "configured": {
+      "address": 536871291,
+      "size": 1
+    }
+  },
+  "values": {
+    "xinput": 1,
+    "last_report": [
+      0,
+      8,
+      5,
+      8,
+      0,
+      8,
+      215,
+      6,
+      0,
+      8
+    ],
+    "seen_reset": 1,
+    "suspended": 0,
+    "configured": 1
+  },
+  "USB_EP1R": 1633,
+  "USB_CNTR": 0,
+  "USB_ISTR": 8960,
+  "USB_DADDR": 136,
+  "status": "pyocd> Core 0 (Cortex-M3):  Running",
+  "commands": [
+    {
+      "command": "read32 0x20000000 4",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> 20000000:  00000101                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000011c 4",
+      "output": "pyocd> 2000011c:  08050800                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000120 4",
+      "output": "pyocd> 20000120:  06d70800                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000124 4",
+      "output": "pyocd> 20000124:  06800800                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  01000100                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  01000100                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000178 4",
+      "output": "pyocd> 20000178:  01000100                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c04 4",
+      "output": "pyocd> 40005c04:  00000661                               |...a|\n"
+    },
+    {
+      "command": "read32 0x40005c40 4",
+      "output": "pyocd> 40005c40:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40005c44 4",
+      "output": "pyocd> 40005c44:  00002300                               |..#.|\n"
+    },
+    {
+      "command": "read32 0x40005c4c 4",
+      "output": "pyocd> 40005c4c:  00000088                               |....|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    }
+  ]
+}

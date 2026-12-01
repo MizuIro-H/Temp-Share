@@ -1,0 +1,77 @@
+{
+  "stamp": "20261112-095310",
+  "test": "boot1_input_and_memory_alias",
+  "status": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running",
+  "alias_vector": [
+    536871420,
+    536866849
+  ],
+  "SRAM_vector": [
+    1054238876,
+    3084087261
+  ],
+  "DBGMCU_IDCODE": 537093136,
+  "CPUID": 1092600369,
+  "APB2ENR_before": 16388,
+  "GPIOB_CRL": 1145586756,
+  "GPIOB_IDR": 62675,
+  "GPIOB_IDR_again": 62675,
+  "BOOT1_high": [
+    false,
+    false
+  ],
+  "commands": [
+    {
+      "command": "status",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> Core 0 (Cortex-M3):  Running\n"
+    },
+    {
+      "command": "read32 0x00000000 4",
+      "output": "pyocd> 00000000:  200001fc                               | ...|\n"
+    },
+    {
+      "command": "read32 0x00000004 4",
+      "output": "pyocd> 00000004:  1ffff021                               |...!|\n"
+    },
+    {
+      "command": "read32 0x20000000 4",
+      "output": "pyocd> 20000000:  3ed6689c                               |>.h.|\n"
+    },
+    {
+      "command": "read32 0x20000004 4",
+      "output": "pyocd> 20000004:  b7d36fdd                               |..o.|\n"
+    },
+    {
+      "command": "read32 0xe0042000 4",
+      "output": "pyocd> e0042000:  20036410                               | .d.|\n"
+    },
+    {
+      "command": "read32 0xe000ed00 4",
+      "output": "pyocd> e000ed00:  411fc231                               |A..1|\n"
+    },
+    {
+      "command": "read32 0x40021018 4",
+      "output": "pyocd> 40021018:  00004004                               |..@.|\n"
+    },
+    {
+      "command": "write32 0x40021018 0x0000400c",
+      "output": ""
+    },
+    {
+      "command": "read32 0x40010c00 4",
+      "output": "pyocd> 40010c00:  44484444                               |DHDD|\n"
+    },
+    {
+      "command": "read32 0x40010c08 4",
+      "output": "pyocd> 40010c08:  0000f4d3                               |....|\n"
+    },
+    {
+      "command": "read32 0x40010c08 4",
+      "output": "pyocd> 40010c08:  0000f4d3                               |....|\n"
+    },
+    {
+      "command": "write32 0x40021018 0x00004004",
+      "output": ""
+    }
+  ]
+}

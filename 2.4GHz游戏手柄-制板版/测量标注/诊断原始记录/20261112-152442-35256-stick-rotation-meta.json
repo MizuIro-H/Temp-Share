@@ -1,0 +1,24 @@
+{
+  "stamp": "20261112-152442",
+  "test": "stick_rotation_readonly",
+  "requested_seconds": 300,
+  "marks": [],
+  "usb_file": "E:\\GitHub\\MZIR-s-odd-ideas\\Embedded-YueQian\\Sect-3\\Project3\\2.4GHz\u6e38\u620f\u624b\u67c4-\u5236\u677f\u7248\\\u6d4b\u91cf\u6807\u6ce8\\\u8bca\u65ad\u539f\u59cb\u8bb0\u5f55\\20261112-152442-35256-stick-rotation-usb.jsonl",
+  "adc_file": "E:\\GitHub\\MZIR-s-odd-ideas\\Embedded-YueQian\\Sect-3\\Project3\\2.4GHz\u6e38\u620f\u624b\u67c4-\u5236\u677f\u7248\\\u6d4b\u91cf\u6807\u6ce8\\\u8bca\u65ad\u539f\u59cb\u8bb0\u5f55\\20261112-152442-35256-stick-rotation-adc.jsonl",
+  "connected_indices": [
+    0
+  ],
+  "index": 0,
+  "symbols": {
+    "ms_ticks": 536871180,
+    "axes": 536871392,
+    "adc_raw": 536871456
+  },
+  "vector": 134217797,
+  "error": "RuntimeError(\"pyocd> Error: [Errno 2] No such file or directory: 'E:/GitHub/MZIR-s-odd-ideas/Embedded-YueQian/Sect-3/Project3/2.4GHz\u6e38\u620f\u624b\u67c4-\u5236\u677f\ufffd\\\\udc88/\u6d4b\u91cf\u6807\u6ce8/\u8bca\u65ad\u539f\ufffd\\\\udca7\ufffd\ufffd\\\\udcae\ufffd\u5f55/20261112-152442-35256-stick-rotation-flash.bin'\\n\")",
+  "counts": {
+    "usb": 0,
+    "adc": 0,
+    "usb_errors": 0
+  }
+}

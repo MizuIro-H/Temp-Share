@@ -1,0 +1,195 @@
+{
+  "stamp": "20261112-143942",
+  "test": "post_rework_application_readonly",
+  "observations": [
+    {
+      "host_monotonic": 2180.5512244,
+      "ticks": 294803,
+      "RCC_CR": 50550147,
+      "RCC_CFGR": 1934346,
+      "PLL_ready": true,
+      "HSE_ready": true,
+      "VBUS_ADC": 3766
+    },
+    {
+      "host_monotonic": 2183.56062155,
+      "ticks": 297817,
+      "RCC_CR": 50550147,
+      "RCC_CFGR": 1934346,
+      "PLL_ready": true,
+      "HSE_ready": true,
+      "VBUS_ADC": 3767
+    },
+    {
+      "host_monotonic": 2186.56965145,
+      "ticks": 300830,
+      "RCC_CR": 50550147,
+      "RCC_CFGR": 1934346,
+      "PLL_ready": true,
+      "HSE_ready": true,
+      "VBUS_ADC": 3768
+    },
+    {
+      "host_monotonic": 2189.5803476,
+      "ticks": 303846,
+      "RCC_CR": 50550147,
+      "RCC_CFGR": 1934346,
+      "PLL_ready": true,
+      "HSE_ready": true,
+      "VBUS_ADC": 3764
+    },
+    {
+      "host_monotonic": 2192.5893422,
+      "ticks": 306859,
+      "RCC_CR": 50550147,
+      "RCC_CFGR": 1934346,
+      "PLL_ready": true,
+      "HSE_ready": true,
+      "VBUS_ADC": 3766
+    },
+    {
+      "host_monotonic": 2195.59847875,
+      "ticks": 309873,
+      "RCC_CR": 50550147,
+      "RCC_CFGR": 1934346,
+      "PLL_ready": true,
+      "HSE_ready": true,
+      "VBUS_ADC": 3765
+    }
+  ],
+  "initial_one_second_ticks_delta": 1004,
+  "vector": 134217797,
+  "flash_match": true,
+  "flash_sha256": "f67f21fbecf4808b4c8a3abae5eb8169ce17cbd322957f5053728c6eaa11232b",
+  "host_seconds": 15.047254350000003,
+  "ticks_per_host_second": 1001.5116146421753,
+  "uid": [
+    107609938,
+    1432777040,
+    1728587846
+  ],
+  "expected_USB_serial": "3407A644",
+  "status": "pyocd> Core 0 (Cortex-M3):  Running",
+  "commands": [
+    {
+      "command": "read32 0x00000004 4",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> 00000004:  08000045                               |...E|\n"
+    },
+    {
+      "command": "savemem 0x08000000 8404 C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261112-143942-application-after-rework.bin",
+      "output": "pyocd> Saved 8404 bytes to C:/Users/mizuiroh/AppData/Local/hermes/cache/scratch/r4-diagnostic/20261112-143942-application-after-rework.bin\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00047f93                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000eb6                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  00048b59                               |...Y|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000eb7                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  0004971e                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000eb8                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  0004a2e6                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000eb4                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  0004aeab                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000eb6                               |....|\n"
+    },
+    {
+      "command": "read32 0x2000010c 4",
+      "output": "pyocd> 2000010c:  0004ba71                               |...q|\n"
+    },
+    {
+      "command": "read32 0x40021000 4",
+      "output": "pyocd> 40021000:  03035583                               |..U.|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  001d840a                               |....|\n"
+    },
+    {
+      "command": "read32 0x20000228 4",
+      "output": "pyocd> 20000228:  00000eb5                               |....|\n"
+    },
+    {
+      "command": "read32 0x1ffff7e8 4",
+      "output": "pyocd> 1ffff7e8:  0669ff52                               |.i.R|\n"
+    },
+    {
+      "command": "read32 0x1ffff7ec 4",
+      "output": "pyocd> 1ffff7ec:  55667150                               |UfqP|\n"
+    },
+    {
+      "command": "read32 0x1ffff7f0 4",
+      "output": "pyocd> 1ffff7f0:  67082846                               |g.(F|\n"
+    },
+    {
+      "command": "status",
+      "output": "pyocd> Core 0 (Cortex-M3):  Running\n"
+    }
+  ]
+}

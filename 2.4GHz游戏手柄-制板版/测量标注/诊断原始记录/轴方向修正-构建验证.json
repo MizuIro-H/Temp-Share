@@ -1,0 +1,25 @@
+{
+  "source": "host build and native C regression; not a hardware pass",
+  "assumed_old_direction": "physical up -> screen left; physical right -> screen up; both transports",
+  "correction": "HID X=clamp(4096-old_Y,0,4095), HID Y=old_X; midpoint=2048",
+  "unittest_passed": 6,
+  "native_c_checks": 32830,
+  "both_board_werror_builds": true,
+  "oled64_werror_link": true,
+  "flash_performed": false,
+  "images": {
+    "gamepad": {
+      "bytes": 8452,
+      "sha256": "a2d0c59d8559c0e22d5729cd2eb8ab8aedfda989250d636a76b503f9a2f9c36a",
+      "initial_sp": "0x20005000",
+      "reset_vector": "0x8000045"
+    },
+    "receiver": {
+      "bytes": 5312,
+      "sha256": "66616d51cfaa6260fb1657d39f836eae0a5bb7735445faedee88f0d8ba96b8b0",
+      "initial_sp": "0x20005000",
+      "reset_vector": "0x8000045"
+    }
+  },
+  "baseline_gamepad_sha256": "f67f21fbecf4808b4c8a3abae5eb8169ce17cbd322957f5053728c6eaa11232b"
+}

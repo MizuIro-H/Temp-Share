@@ -1,0 +1,30 @@
+{
+  "stamp": "20261112-100930",
+  "test": "ROM_PA2_weak_pulldown_DC_meter",
+  "operator_voltage_before_V": 3.03,
+  "nominal_prediction_V": 1.2119999999999997,
+  "boot_vector": 536866849,
+  "before": {
+    "CRL": 1145324612,
+    "ADC_CR2": 0,
+    "CFGR": 1048586
+  },
+  "commands": [
+    {
+      "command": "read32 0x00000004 4",
+      "output": "Setting SWD clock to 100 kHz\nConnected to STM32F103C8 [Running]: AE5A5BB500000000000787CD\npyocd> 00000004:  1ffff021                               |...!|\n"
+    },
+    {
+      "command": "read32 0x40010800 4",
+      "output": "pyocd> 40010800:  44444444                               |DDDD|\n"
+    },
+    {
+      "command": "read32 0x40012408 4",
+      "output": "pyocd> 40012408:  00000000                               |....|\n"
+    },
+    {
+      "command": "read32 0x40021004 4",
+      "output": "pyocd> 40021004:  0010000a                               |....|\n"
+    }
+  ]
+}
